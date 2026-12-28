@@ -1,0 +1,23 @@
+id: LL-010
+title: Penggunaan Privilege Tinggi Mendadak
+severity: medium
+description: Event 4672 (special privileges) untuk akun yang sebelumnya tidak pernah memakainya.
+mitre: [T1068]
+type: first_seen
+filter:
+  source_type: winevent
+  event_type: privilege_use
+  # Keterbatasan: akun komputer (berakhiran "$") sering menerima 4672, sehingga
+  # dikecualikan. Akibatnya akun tersembunyi "nama$" luput dari aturan ini.
+  username:
+    not_regex: '(\$$|^(SYSTEM|LOCAL SERVICE|NETWORK SERVICE|DWM-\d+|UMFD-\d+)$)'
+group_by: username
+window: 1h
+learning_period: 24h
+# known: [Administrator]
+false_positives:
+  - Admin baru yang sah
+  - Akun yang baru saja dimasukkan ke grup administrator sesuai prosedur
+response:
+  - Cek perubahan keanggotaan grup (Event 4728, 4732, 4756)
+  - Konfirmasi ke pemilik sistem

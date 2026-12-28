@@ -1,0 +1,15 @@
+# Contoh allowlist. Salin menjadi allowlist.yaml lalu sesuaikan.
+# Event dari IP/akun di sini tidak dievaluasi aturan (tetap dihitung di statistik).
+
+ips:
+  - 192.0.2.10          # server monitoring
+  # - 10.20.0.0/16      # CIDR juga boleh
+
+users:
+  - backup-agent
+
+# Pengecualian per aturan (lebih aman daripada pengecualian global).
+rules:
+  LL-005:
+    users:
+      - deploy          # deploy otomatis berjalan malam hari

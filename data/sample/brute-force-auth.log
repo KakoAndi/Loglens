@@ -1,0 +1,582 @@
+Nov 30 00:17:00 web01 CRON[2020]: pam_unix(cron:session): session opened for user root
+Nov 30 02:17:00 web01 CRON[9220]: pam_unix(cron:session): session opened for user root
+Nov 30 04:17:00 web01 CRON[16420]: pam_unix(cron:session): session opened for user root
+Nov 30 06:17:00 web01 CRON[23620]: pam_unix(cron:session): session opened for user root
+Nov 30 08:10:10 web01 sshd[30410]: Accepted password for sari from 192.0.2.34 port 55017 ssh2
+Nov 30 08:10:11 web01 sshd[30411]: pam_unix(sshd:session): session opened for user sari(uid=1001)
+Nov 30 08:17:00 web01 CRON[30820]: pam_unix(cron:session): session opened for user root
+Nov 30 08:43:24 web01 sshd[2404]: Accepted publickey for budi from 192.0.2.21 port 42686 ssh2: ED25519 SHA256:contohsidikjari
+Nov 30 08:43:25 web01 sshd[2405]: pam_unix(sshd:session): session opened for user budi(uid=1001)
+Nov 30 08:55:29 web01 sudo[3129]: budi : TTY=pts/0 ; USER=root ; COMMAND=/usr/bin/apt update
+Nov 30 09:02:07 web01 sshd[3527]: Failed password for budi from 192.0.2.21 port 56640 ssh2
+Nov 30 09:02:26 web01 sshd[3546]: Accepted password for budi from 192.0.2.21 port 41643 ssh2
+Nov 30 09:02:27 web01 sshd[3547]: pam_unix(sshd:session): session opened for user budi(uid=1001)
+Nov 30 09:02:27 web01 sshd[3547]: Accepted password for budi from 192.0.2.21 port 56640 ssh2
+Nov 30 09:02:28 web01 sshd[3548]: pam_unix(sshd:session): session opened for user budi(uid=1001)
+Nov 30 09:14:13 web01 sshd[4253]: Accepted password for budi from 192.0.2.21 port 47707 ssh2
+Nov 30 09:14:14 web01 sshd[4254]: pam_unix(sshd:session): session opened for user budi(uid=1001)
+Nov 30 09:20:01 web01 sshd[4601]: Accepted publickey for sari from 192.0.2.34 port 57617 ssh2: ED25519 SHA256:contohsidikjari
+Nov 30 09:20:02 web01 sshd[4602]: pam_unix(sshd:session): session opened for user sari(uid=1001)
+Nov 30 10:17:00 web01 CRON[8020]: pam_unix(cron:session): session opened for user root
+Nov 30 10:22:57 web01 sshd[8377]: Accepted password for sari from 192.0.2.34 port 49830 ssh2
+Nov 30 10:22:58 web01 sshd[8378]: pam_unix(sshd:session): session opened for user sari(uid=1001)
+Nov 30 10:26:40 web01 sshd[8600]: Failed password for dewi from 192.0.2.58 port 48666 ssh2
+Nov 30 10:27:00 web01 sshd[8620]: Accepted password for dewi from 192.0.2.58 port 48666 ssh2
+Nov 30 10:27:01 web01 sshd[8621]: pam_unix(sshd:session): session opened for user dewi(uid=1001)
+Nov 30 11:42:22 web01 sudo[13142]: budi : TTY=pts/0 ; USER=root ; COMMAND=/usr/bin/apt update
+Nov 30 11:43:06 web01 sshd[13186]: Accepted publickey for sari from 192.0.2.34 port 50295 ssh2: ED25519 SHA256:contohsidikjari
+Nov 30 11:43:07 web01 sshd[13187]: pam_unix(sshd:session): session opened for user sari(uid=1001)
+Nov 30 12:17:00 web01 CRON[15220]: pam_unix(cron:session): session opened for user root
+Nov 30 12:34:17 web01 sudo[16257]: budi : TTY=pts/0 ; USER=root ; COMMAND=/usr/bin/apt update
+Nov 30 12:48:20 web01 sudo[17100]: budi : TTY=pts/0 ; USER=root ; COMMAND=/usr/bin/apt update
+Nov 30 12:57:28 web01 sshd[17648]: Accepted publickey for dewi from 192.0.2.58 port 49232 ssh2: ED25519 SHA256:contohsidikjari
+Nov 30 12:57:29 web01 sshd[17649]: pam_unix(sshd:session): session opened for user dewi(uid=1001)
+Nov 30 13:11:16 web01 sshd[18476]: Accepted publickey for andi from 192.0.2.47 port 45169 ssh2: ED25519 SHA256:contohsidikjari
+Nov 30 13:11:17 web01 sshd[18477]: pam_unix(sshd:session): session opened for user andi(uid=1001)
+Nov 30 14:17:00 web01 CRON[22420]: pam_unix(cron:session): session opened for user root
+Nov 30 14:21:12 web01 sshd[22672]: Accepted publickey for andi from 192.0.2.47 port 42254 ssh2: ED25519 SHA256:contohsidikjari
+Nov 30 14:21:13 web01 sshd[22673]: pam_unix(sshd:session): session opened for user andi(uid=1001)
+Nov 30 16:17:00 web01 CRON[29620]: pam_unix(cron:session): session opened for user root
+Nov 30 16:53:36 web01 sudo[1816]: budi : TTY=pts/0 ; USER=root ; COMMAND=/usr/bin/apt update
+Nov 30 17:12:02 web01 sudo[2922]: budi : TTY=pts/0 ; USER=root ; COMMAND=/usr/bin/apt update
+Nov 30 17:37:44 web01 sshd[4464]: Accepted publickey for andi from 192.0.2.47 port 40256 ssh2: ED25519 SHA256:contohsidikjari
+Nov 30 17:37:45 web01 sshd[4465]: pam_unix(sshd:session): session opened for user andi(uid=1001)
+Nov 30 18:17:00 web01 CRON[6820]: pam_unix(cron:session): session opened for user root
+Nov 30 20:17:00 web01 CRON[14020]: pam_unix(cron:session): session opened for user root
+Nov 30 22:17:00 web01 CRON[21220]: pam_unix(cron:session): session opened for user root
+Dec  1 00:17:00 web01 CRON[2020]: pam_unix(cron:session): session opened for user root
+Dec  1 02:17:00 web01 CRON[9220]: pam_unix(cron:session): session opened for user root
+Dec  1 04:17:00 web01 CRON[16420]: pam_unix(cron:session): session opened for user root
+Dec  1 06:17:00 web01 CRON[23620]: pam_unix(cron:session): session opened for user root
+Dec  1 08:17:00 web01 CRON[30820]: pam_unix(cron:session): session opened for user root
+Dec  1 08:30:08 web01 sudo[1608]: budi : TTY=pts/0 ; USER=root ; COMMAND=/usr/bin/apt update
+Dec  1 10:02:11 web01 sshd[7131]: Accepted password for sari from 192.0.2.34 port 42465 ssh2
+Dec  1 10:02:12 web01 sshd[7132]: pam_unix(sshd:session): session opened for user sari(uid=1001)
+Dec  1 10:17:00 web01 CRON[8020]: pam_unix(cron:session): session opened for user root
+Dec  1 10:19:12 web01 sshd[8152]: Accepted password for andi from 192.0.2.47 port 41370 ssh2
+Dec  1 10:19:13 web01 sshd[8153]: pam_unix(sshd:session): session opened for user andi(uid=1001)
+Dec  1 10:48:48 web01 sshd[9928]: Accepted password for andi from 192.0.2.47 port 47757 ssh2
+Dec  1 10:48:49 web01 sshd[9929]: pam_unix(sshd:session): session opened for user andi(uid=1001)
+Dec  1 11:37:59 web01 sshd[12879]: Accepted password for dewi from 192.0.2.58 port 55083 ssh2
+Dec  1 11:38:00 web01 sshd[12880]: pam_unix(sshd:session): session opened for user dewi(uid=1001)
+Dec  1 12:03:29 web01 sshd[14409]: Accepted publickey for dewi from 192.0.2.58 port 40775 ssh2: ED25519 SHA256:contohsidikjari
+Dec  1 12:03:30 web01 sshd[14410]: pam_unix(sshd:session): session opened for user dewi(uid=1001)
+Dec  1 12:17:00 web01 CRON[15220]: pam_unix(cron:session): session opened for user root
+Dec  1 12:31:03 web01 sshd[16063]: Accepted password for dewi from 192.0.2.58 port 48742 ssh2
+Dec  1 12:31:04 web01 sshd[16064]: pam_unix(sshd:session): session opened for user dewi(uid=1001)
+Dec  1 12:46:07 web01 sshd[16967]: Accepted publickey for budi from 192.0.2.21 port 45294 ssh2: ED25519 SHA256:contohsidikjari
+Dec  1 12:46:08 web01 sshd[16968]: pam_unix(sshd:session): session opened for user budi(uid=1001)
+Dec  1 13:00:03 web01 sshd[17803]: Failed password for admin from 198.51.100.23 port 30000 ssh2
+Dec  1 13:00:03 web01 sshd[17803]: Failed password for root from 198.51.100.23 port 30001 ssh2
+Dec  1 13:00:03 web01 sshd[17803]: Failed password for root from 198.51.100.23 port 30002 ssh2
+Dec  1 13:00:06 web01 sshd[17806]: Failed password for admin from 198.51.100.23 port 30003 ssh2
+Dec  1 13:00:07 web01 sshd[17807]: Failed password for root from 198.51.100.23 port 30004 ssh2
+Dec  1 13:00:08 web01 sshd[17808]: Failed password for root from 198.51.100.23 port 30005 ssh2
+Dec  1 13:00:09 web01 sshd[17809]: Failed password for admin from 198.51.100.23 port 30006 ssh2
+Dec  1 13:00:10 web01 sshd[17810]: Failed password for root from 198.51.100.23 port 30007 ssh2
+Dec  1 13:00:13 web01 sshd[17813]: Failed password for root from 198.51.100.23 port 30008 ssh2
+Dec  1 13:00:13 web01 sshd[17813]: Failed password for admin from 198.51.100.23 port 30009 ssh2
+Dec  1 13:00:16 web01 sshd[17816]: Failed password for root from 198.51.100.23 port 30010 ssh2
+Dec  1 13:00:19 web01 sshd[17819]: Failed password for root from 198.51.100.23 port 30011 ssh2
+Dec  1 13:00:21 web01 sshd[17821]: Failed password for admin from 198.51.100.23 port 30012 ssh2
+Dec  1 13:00:21 web01 sshd[17821]: Failed password for root from 198.51.100.23 port 30013 ssh2
+Dec  1 13:00:23 web01 sshd[17823]: Failed password for root from 198.51.100.23 port 30014 ssh2
+Dec  1 13:00:25 web01 sshd[17825]: Failed password for admin from 198.51.100.23 port 30015 ssh2
+Dec  1 13:00:25 web01 sshd[17825]: Failed password for root from 198.51.100.23 port 30016 ssh2
+Dec  1 13:00:25 web01 sshd[17825]: Failed password for root from 198.51.100.23 port 30017 ssh2
+Dec  1 13:00:25 web01 sshd[17825]: Failed password for admin from 198.51.100.23 port 30018 ssh2
+Dec  1 13:00:26 web01 sshd[17826]: Failed password for root from 198.51.100.23 port 30019 ssh2
+Dec  1 13:00:27 web01 sshd[17827]: Failed password for root from 198.51.100.23 port 30020 ssh2
+Dec  1 13:00:29 web01 sshd[17829]: Failed password for admin from 198.51.100.23 port 30021 ssh2
+Dec  1 13:00:31 web01 sshd[17831]: Failed password for root from 198.51.100.23 port 30022 ssh2
+Dec  1 13:00:31 web01 sshd[17831]: Failed password for root from 198.51.100.23 port 30023 ssh2
+Dec  1 13:00:33 web01 sshd[17833]: Failed password for admin from 198.51.100.23 port 30024 ssh2
+Dec  1 13:00:33 web01 sshd[17833]: Connection closed by authenticating user admin 198.51.100.23 port 30024
+Dec  1 13:00:34 web01 sshd[17834]: Failed password for root from 198.51.100.23 port 30025 ssh2
+Dec  1 13:00:37 web01 sshd[17837]: Failed password for root from 198.51.100.23 port 30026 ssh2
+Dec  1 13:00:40 web01 sshd[17840]: Failed password for admin from 198.51.100.23 port 30027 ssh2
+Dec  1 13:00:43 web01 sshd[17843]: Failed password for root from 198.51.100.23 port 30028 ssh2
+Dec  1 13:00:45 web01 sshd[17845]: Failed password for root from 198.51.100.23 port 30029 ssh2
+Dec  1 13:00:47 web01 sshd[17847]: Failed password for admin from 198.51.100.23 port 30030 ssh2
+Dec  1 13:00:48 web01 sshd[17848]: Failed password for root from 198.51.100.23 port 30031 ssh2
+Dec  1 13:00:50 web01 sshd[17850]: Failed password for root from 198.51.100.23 port 30032 ssh2
+Dec  1 13:00:52 web01 sshd[17852]: Failed password for admin from 198.51.100.23 port 30033 ssh2
+Dec  1 13:00:53 web01 sshd[17853]: Failed password for root from 198.51.100.23 port 30034 ssh2
+Dec  1 13:00:53 web01 sshd[17853]: Failed password for root from 198.51.100.23 port 30035 ssh2
+Dec  1 13:00:54 web01 sshd[17854]: Failed password for admin from 198.51.100.23 port 30036 ssh2
+Dec  1 13:00:57 web01 sshd[17857]: Failed password for root from 198.51.100.23 port 30037 ssh2
+Dec  1 13:00:59 web01 sshd[17859]: Failed password for root from 198.51.100.23 port 30038 ssh2
+Dec  1 13:01:00 web01 sshd[17860]: Failed password for admin from 198.51.100.23 port 30039 ssh2
+Dec  1 13:01:01 web01 sshd[17861]: Failed password for root from 198.51.100.23 port 30040 ssh2
+Dec  1 13:01:02 web01 sshd[17862]: Failed password for root from 198.51.100.23 port 30041 ssh2
+Dec  1 13:01:03 web01 sshd[17863]: Failed password for admin from 198.51.100.23 port 30042 ssh2
+Dec  1 13:01:04 web01 sshd[17864]: Failed password for root from 198.51.100.23 port 30043 ssh2
+Dec  1 13:01:04 web01 sshd[17864]: Failed password for root from 198.51.100.23 port 30044 ssh2
+Dec  1 13:01:04 web01 sshd[17864]: Failed password for admin from 198.51.100.23 port 30045 ssh2
+Dec  1 13:01:06 web01 sshd[17866]: Failed password for root from 198.51.100.23 port 30046 ssh2
+Dec  1 13:01:06 web01 sshd[17866]: Failed password for root from 198.51.100.23 port 30047 ssh2
+Dec  1 13:01:07 web01 sshd[17867]: Failed password for admin from 198.51.100.23 port 30048 ssh2
+Dec  1 13:01:08 web01 sshd[17868]: Failed password for root from 198.51.100.23 port 30049 ssh2
+Dec  1 13:01:08 web01 sshd[17868]: Connection closed by authenticating user root 198.51.100.23 port 30049
+Dec  1 13:01:10 web01 sshd[17870]: Failed password for root from 198.51.100.23 port 30050 ssh2
+Dec  1 13:01:11 web01 sshd[17871]: Failed password for admin from 198.51.100.23 port 30051 ssh2
+Dec  1 13:01:11 web01 sshd[17871]: Failed password for root from 198.51.100.23 port 30052 ssh2
+Dec  1 13:01:14 web01 sshd[17874]: Failed password for root from 198.51.100.23 port 30053 ssh2
+Dec  1 13:01:16 web01 sshd[17876]: Failed password for admin from 198.51.100.23 port 30054 ssh2
+Dec  1 13:01:18 web01 sshd[17878]: Failed password for root from 198.51.100.23 port 30055 ssh2
+Dec  1 13:01:18 web01 sshd[17878]: Failed password for root from 198.51.100.23 port 30056 ssh2
+Dec  1 13:01:20 web01 sshd[17880]: Failed password for admin from 198.51.100.23 port 30057 ssh2
+Dec  1 13:01:20 web01 sshd[17880]: Failed password for root from 198.51.100.23 port 30058 ssh2
+Dec  1 13:01:22 web01 sshd[17882]: Failed password for root from 198.51.100.23 port 30059 ssh2
+Dec  1 13:01:23 web01 sshd[17883]: Failed password for admin from 198.51.100.23 port 30060 ssh2
+Dec  1 13:01:26 web01 sshd[17886]: Failed password for root from 198.51.100.23 port 30061 ssh2
+Dec  1 13:01:28 web01 sshd[17888]: Failed password for root from 198.51.100.23 port 30062 ssh2
+Dec  1 13:01:29 web01 sshd[17889]: Failed password for admin from 198.51.100.23 port 30063 ssh2
+Dec  1 13:01:31 web01 sshd[17891]: Failed password for root from 198.51.100.23 port 30064 ssh2
+Dec  1 13:01:32 web01 sshd[17892]: Failed password for root from 198.51.100.23 port 30065 ssh2
+Dec  1 13:01:35 web01 sshd[17895]: Failed password for admin from 198.51.100.23 port 30066 ssh2
+Dec  1 13:01:35 web01 sshd[17895]: Failed password for root from 198.51.100.23 port 30067 ssh2
+Dec  1 13:01:35 web01 sshd[17895]: Failed password for root from 198.51.100.23 port 30068 ssh2
+Dec  1 13:01:38 web01 sshd[17898]: Failed password for admin from 198.51.100.23 port 30069 ssh2
+Dec  1 13:01:39 web01 sshd[17899]: Failed password for root from 198.51.100.23 port 30070 ssh2
+Dec  1 13:01:40 web01 sshd[17900]: Failed password for root from 198.51.100.23 port 30071 ssh2
+Dec  1 13:01:40 web01 sshd[17900]: Failed password for admin from 198.51.100.23 port 30072 ssh2
+Dec  1 13:01:41 web01 sshd[17901]: Failed password for root from 198.51.100.23 port 30073 ssh2
+Dec  1 13:01:41 web01 sshd[17901]: Failed password for root from 198.51.100.23 port 30074 ssh2
+Dec  1 13:01:41 web01 sshd[17901]: Connection closed by authenticating user root 198.51.100.23 port 30074
+Dec  1 13:01:43 web01 sshd[17903]: Failed password for admin from 198.51.100.23 port 30075 ssh2
+Dec  1 13:01:44 web01 sshd[17904]: Failed password for root from 198.51.100.23 port 30076 ssh2
+Dec  1 13:01:46 web01 sshd[17906]: Failed password for root from 198.51.100.23 port 30077 ssh2
+Dec  1 13:01:49 web01 sshd[17909]: Failed password for admin from 198.51.100.23 port 30078 ssh2
+Dec  1 13:01:50 web01 sshd[17910]: Failed password for root from 198.51.100.23 port 30079 ssh2
+Dec  1 13:01:51 web01 sshd[17911]: Failed password for root from 198.51.100.23 port 30080 ssh2
+Dec  1 13:01:52 web01 sshd[17912]: Failed password for admin from 198.51.100.23 port 30081 ssh2
+Dec  1 13:01:53 web01 sshd[17913]: Failed password for root from 198.51.100.23 port 30082 ssh2
+Dec  1 13:01:54 web01 sshd[17914]: Failed password for root from 198.51.100.23 port 30083 ssh2
+Dec  1 13:01:57 web01 sshd[17917]: Failed password for admin from 198.51.100.23 port 30084 ssh2
+Dec  1 13:01:58 web01 sshd[17918]: Failed password for root from 198.51.100.23 port 30085 ssh2
+Dec  1 13:02:01 web01 sshd[17921]: Failed password for root from 198.51.100.23 port 30086 ssh2
+Dec  1 13:02:04 web01 sshd[17924]: Failed password for admin from 198.51.100.23 port 30087 ssh2
+Dec  1 13:02:07 web01 sshd[17927]: Failed password for root from 198.51.100.23 port 30088 ssh2
+Dec  1 13:02:07 web01 sshd[17927]: Failed password for root from 198.51.100.23 port 30089 ssh2
+Dec  1 13:02:09 web01 sshd[17929]: Failed password for admin from 198.51.100.23 port 30090 ssh2
+Dec  1 13:02:12 web01 sshd[17932]: Failed password for root from 198.51.100.23 port 30091 ssh2
+Dec  1 13:02:13 web01 sshd[17933]: Failed password for root from 198.51.100.23 port 30092 ssh2
+Dec  1 13:02:15 web01 sshd[17935]: Failed password for admin from 198.51.100.23 port 30093 ssh2
+Dec  1 13:02:18 web01 sshd[17938]: Failed password for root from 198.51.100.23 port 30094 ssh2
+Dec  1 13:02:19 web01 sshd[17939]: Failed password for root from 198.51.100.23 port 30095 ssh2
+Dec  1 13:02:20 web01 sshd[17940]: Failed password for admin from 198.51.100.23 port 30096 ssh2
+Dec  1 13:02:22 web01 sshd[17942]: Failed password for root from 198.51.100.23 port 30097 ssh2
+Dec  1 13:02:24 web01 sshd[17944]: Failed password for root from 198.51.100.23 port 30098 ssh2
+Dec  1 13:02:25 web01 sshd[17945]: Failed password for admin from 198.51.100.23 port 30099 ssh2
+Dec  1 13:02:25 web01 sshd[17945]: Connection closed by authenticating user admin 198.51.100.23 port 30099
+Dec  1 13:02:28 web01 sshd[17948]: Failed password for root from 198.51.100.23 port 30100 ssh2
+Dec  1 13:02:31 web01 sshd[17951]: Failed password for root from 198.51.100.23 port 30101 ssh2
+Dec  1 13:02:33 web01 sshd[17953]: Failed password for admin from 198.51.100.23 port 30102 ssh2
+Dec  1 13:02:34 web01 sshd[17954]: Failed password for root from 198.51.100.23 port 30103 ssh2
+Dec  1 13:02:37 web01 sshd[17957]: Failed password for root from 198.51.100.23 port 30104 ssh2
+Dec  1 13:02:38 web01 sshd[17958]: Failed password for admin from 198.51.100.23 port 30105 ssh2
+Dec  1 13:02:38 web01 sshd[17958]: Failed password for root from 198.51.100.23 port 30106 ssh2
+Dec  1 13:02:39 web01 sshd[17959]: Failed password for root from 198.51.100.23 port 30107 ssh2
+Dec  1 13:02:39 web01 sshd[17959]: Failed password for admin from 198.51.100.23 port 30108 ssh2
+Dec  1 13:02:40 web01 sshd[17960]: Failed password for root from 198.51.100.23 port 30109 ssh2
+Dec  1 13:02:42 web01 sshd[17962]: Failed password for root from 198.51.100.23 port 30110 ssh2
+Dec  1 13:02:43 web01 sshd[17963]: Failed password for admin from 198.51.100.23 port 30111 ssh2
+Dec  1 13:02:43 web01 sshd[17963]: Failed password for root from 198.51.100.23 port 30112 ssh2
+Dec  1 13:02:44 web01 sshd[17964]: Failed password for root from 198.51.100.23 port 30113 ssh2
+Dec  1 13:02:46 web01 sshd[17966]: Failed password for admin from 198.51.100.23 port 30114 ssh2
+Dec  1 13:02:49 web01 sshd[17969]: Failed password for root from 198.51.100.23 port 30115 ssh2
+Dec  1 13:02:50 web01 sshd[17970]: Failed password for root from 198.51.100.23 port 30116 ssh2
+Dec  1 13:02:51 web01 sshd[17971]: Failed password for admin from 198.51.100.23 port 30117 ssh2
+Dec  1 13:02:54 web01 sshd[17974]: Failed password for root from 198.51.100.23 port 30118 ssh2
+Dec  1 13:02:56 web01 sshd[17976]: Failed password for root from 198.51.100.23 port 30119 ssh2
+Dec  1 13:02:58 web01 sshd[17978]: Failed password for admin from 198.51.100.23 port 30120 ssh2
+   baris rusak akibat rotasi log
+Dec  1 13:03:01 web01 sshd[17981]: Failed password for root from 198.51.100.23 port 30121 ssh2
+Dec  1 13:03:03 web01 sshd[17983]: Failed password for root from 198.51.100.23 port 30122 ssh2
+Dec  1 13:03:04 web01 sshd[17984]: Failed password for admin from 198.51.100.23 port 30123 ssh2
+Dec  1 13:03:05 web01 sshd[17985]: Failed password for root from 198.51.100.23 port 30124 ssh2
+Dec  1 13:03:05 web01 sshd[17985]: Connection closed by authenticating user root 198.51.100.23 port 30124
+Dec  1 13:03:06 web01 sshd[17986]: Failed password for root from 198.51.100.23 port 30125 ssh2
+Dec  1 13:03:07 web01 sshd[17987]: Failed password for admin from 198.51.100.23 port 30126 ssh2
+Dec  1 13:03:10 web01 sshd[17990]: Failed password for root from 198.51.100.23 port 30127 ssh2
+Dec  1 13:03:12 web01 sshd[17992]: Failed password for root from 198.51.100.23 port 30128 ssh2
+Dec  1 13:03:14 web01 sshd[17994]: Failed password for admin from 198.51.100.23 port 30129 ssh2
+Dec  1 13:03:15 web01 sshd[17995]: Failed password for root from 198.51.100.23 port 30130 ssh2
+Dec  1 13:03:18 web01 sshd[17998]: Failed password for root from 198.51.100.23 port 30131 ssh2
+Dec  1 13:03:20 web01 sshd[18000]: Failed password for admin from 198.51.100.23 port 30132 ssh2
+Dec  1 13:03:22 web01 sshd[18002]: Failed password for root from 198.51.100.23 port 30133 ssh2
+Dec  1 13:03:24 web01 sshd[18004]: Failed password for root from 198.51.100.23 port 30134 ssh2
+Dec  1 13:03:26 web01 sshd[18006]: Failed password for admin from 198.51.100.23 port 30135 ssh2
+Dec  1 13:03:27 web01 sshd[18007]: Failed password for root from 198.51.100.23 port 30136 ssh2
+Dec  1 13:03:28 web01 sshd[18008]: Failed password for root from 198.51.100.23 port 30137 ssh2
+Dec  1 13:03:29 web01 sshd[18009]: Failed password for admin from 198.51.100.23 port 30138 ssh2
+Dec  1 13:03:31 web01 sshd[18011]: Failed password for root from 198.51.100.23 port 30139 ssh2
+Dec  1 13:03:33 web01 sshd[18013]: Failed password for root from 198.51.100.23 port 30140 ssh2
+Dec  1 13:03:33 web01 sshd[18013]: Failed password for admin from 198.51.100.23 port 30141 ssh2
+Dec  1 13:03:33 web01 sshd[18013]: Failed password for root from 198.51.100.23 port 30142 ssh2
+Dec  1 13:03:33 web01 sshd[18013]: Failed password for root from 198.51.100.23 port 30143 ssh2
+Dec  1 13:03:34 web01 sshd[18014]: Failed password for admin from 198.51.100.23 port 30144 ssh2
+Dec  1 13:03:37 web01 sshd[18017]: Failed password for root from 198.51.100.23 port 30145 ssh2
+Dec  1 13:03:38 web01 sshd[18018]: Failed password for root from 198.51.100.23 port 30146 ssh2
+Dec  1 13:03:41 web01 sshd[18021]: Failed password for admin from 198.51.100.23 port 30147 ssh2
+Dec  1 13:03:43 web01 sshd[18023]: Failed password for root from 198.51.100.23 port 30148 ssh2
+Dec  1 13:03:45 web01 sshd[18025]: Failed password for root from 198.51.100.23 port 30149 ssh2
+Dec  1 13:03:45 web01 sshd[18025]: Connection closed by authenticating user root 198.51.100.23 port 30149
+Dec  1 13:03:45 web01 sshd[18025]: Failed password for admin from 198.51.100.23 port 30150 ssh2
+Dec  1 13:03:47 web01 sshd[18027]: Failed password for root from 198.51.100.23 port 30151 ssh2
+Dec  1 13:03:49 web01 sshd[18029]: Failed password for root from 198.51.100.23 port 30152 ssh2
+Dec  1 13:03:51 web01 sshd[18031]: Failed password for admin from 198.51.100.23 port 30153 ssh2
+Dec  1 13:03:53 web01 sshd[18033]: Failed password for root from 198.51.100.23 port 30154 ssh2
+Dec  1 13:03:55 web01 sshd[18035]: Failed password for root from 198.51.100.23 port 30155 ssh2
+Dec  1 13:03:56 web01 sshd[18036]: Failed password for admin from 198.51.100.23 port 30156 ssh2
+Dec  1 13:03:58 web01 sshd[18038]: Failed password for root from 198.51.100.23 port 30157 ssh2
+Dec  1 13:03:58 web01 sshd[18038]: Failed password for root from 198.51.100.23 port 30158 ssh2
+Dec  1 13:04:01 web01 sshd[18041]: Failed password for admin from 198.51.100.23 port 30159 ssh2
+Dec  1 13:04:04 web01 sshd[18044]: Failed password for root from 198.51.100.23 port 30160 ssh2
+Dec  1 13:04:04 web01 sshd[18044]: Failed password for root from 198.51.100.23 port 30161 ssh2
+Dec  1 13:04:07 web01 sshd[18047]: Failed password for admin from 198.51.100.23 port 30162 ssh2
+Dec  1 13:04:09 web01 sshd[18049]: Failed password for root from 198.51.100.23 port 30163 ssh2
+Dec  1 13:04:10 web01 sshd[18050]: Failed password for root from 198.51.100.23 port 30164 ssh2
+Dec  1 13:04:13 web01 sshd[18053]: Failed password for admin from 198.51.100.23 port 30165 ssh2
+Dec  1 13:04:14 web01 sshd[18054]: Failed password for root from 198.51.100.23 port 30166 ssh2
+Dec  1 13:04:14 web01 sshd[18054]: Failed password for root from 198.51.100.23 port 30167 ssh2
+Dec  1 13:04:15 web01 sshd[18055]: Failed password for admin from 198.51.100.23 port 30168 ssh2
+Dec  1 13:04:17 web01 sshd[18057]: Failed password for root from 198.51.100.23 port 30169 ssh2
+Dec  1 13:04:18 web01 sshd[18058]: Failed password for root from 198.51.100.23 port 30170 ssh2
+Dec  1 13:04:20 web01 sshd[18060]: Failed password for admin from 198.51.100.23 port 30171 ssh2
+Dec  1 13:04:20 web01 sshd[18060]: Failed password for root from 198.51.100.23 port 30172 ssh2
+Dec  1 13:04:23 web01 sshd[18063]: Failed password for root from 198.51.100.23 port 30173 ssh2
+Dec  1 13:04:26 web01 sshd[18066]: Failed password for admin from 198.51.100.23 port 30174 ssh2
+Dec  1 13:04:26 web01 sshd[18066]: Connection closed by authenticating user admin 198.51.100.23 port 30174
+Dec  1 13:04:27 web01 sshd[18067]: Failed password for root from 198.51.100.23 port 30175 ssh2
+Dec  1 13:04:29 web01 sshd[18069]: Failed password for root from 198.51.100.23 port 30176 ssh2
+Dec  1 13:04:30 web01 sshd[18070]: Failed password for admin from 198.51.100.23 port 30177 ssh2
+Dec  1 13:04:32 web01 sshd[18072]: Failed password for root from 198.51.100.23 port 30178 ssh2
+Dec  1 13:04:32 web01 sshd[18072]: Failed password for root from 198.51.100.23 port 30179 ssh2
+Dec  1 13:04:35 web01 sshd[18075]: Failed password for admin from 198.51.100.23 port 30180 ssh2
+Dec  1 13:04:36 web01 sshd[18076]: Failed password for root from 198.51.100.23 port 30181 ssh2
+Dec  1 13:04:39 web01 sshd[18079]: Failed password for root from 198.51.100.23 port 30182 ssh2
+Dec  1 13:04:41 web01 sshd[18081]: Failed password for admin from 198.51.100.23 port 30183 ssh2
+Dec  1 13:04:43 web01 sshd[18083]: Failed password for root from 198.51.100.23 port 30184 ssh2
+Dec  1 13:04:44 web01 sshd[18084]: Failed password for root from 198.51.100.23 port 30185 ssh2
+Dec  1 13:04:45 web01 sshd[18085]: Failed password for admin from 198.51.100.23 port 30186 ssh2
+Dec  1 13:04:46 web01 sshd[18086]: Failed password for root from 198.51.100.23 port 30187 ssh2
+Dec  1 13:04:47 web01 sshd[18087]: Failed password for root from 198.51.100.23 port 30188 ssh2
+Dec  1 13:04:49 web01 sshd[18089]: Failed password for admin from 198.51.100.23 port 30189 ssh2
+Dec  1 13:04:51 web01 sshd[18091]: Failed password for root from 198.51.100.23 port 30190 ssh2
+Dec  1 13:04:51 web01 sshd[18091]: Failed password for root from 198.51.100.23 port 30191 ssh2
+Dec  1 13:04:53 web01 sshd[18093]: Failed password for admin from 198.51.100.23 port 30192 ssh2
+Dec  1 13:04:54 web01 sshd[18094]: Failed password for root from 198.51.100.23 port 30193 ssh2
+Dec  1 13:04:56 web01 sshd[18096]: Failed password for root from 198.51.100.23 port 30194 ssh2
+Dec  1 13:04:56 web01 sshd[18096]: Failed password for admin from 198.51.100.23 port 30195 ssh2
+Dec  1 13:04:56 web01 sshd[18096]: Failed password for root from 198.51.100.23 port 30196 ssh2
+Dec  1 13:04:57 web01 sshd[18097]: Failed password for root from 198.51.100.23 port 30197 ssh2
+Dec  1 13:04:58 web01 sshd[18098]: Failed password for admin from 198.51.100.23 port 30198 ssh2
+Dec  1 13:04:59 web01 sshd[18099]: Failed password for root from 198.51.100.23 port 30199 ssh2
+Dec  1 13:04:59 web01 sshd[18099]: Connection closed by authenticating user root 198.51.100.23 port 30199
+Dec  1 13:04:59 web01 sshd[18099]: Failed password for root from 198.51.100.23 port 30200 ssh2
+Dec  1 13:05:00 web01 sshd[18100]: Failed password for admin from 198.51.100.23 port 30201 ssh2
+Dec  1 13:05:02 web01 sshd[18102]: Failed password for root from 198.51.100.23 port 30202 ssh2
+Dec  1 13:05:02 web01 sshd[18102]: Failed password for root from 198.51.100.23 port 30203 ssh2
+Dec  1 13:05:02 web01 sshd[18102]: Failed password for admin from 198.51.100.23 port 30204 ssh2
+Dec  1 13:05:05 web01 sshd[18105]: Failed password for root from 198.51.100.23 port 30205 ssh2
+Dec  1 13:05:07 web01 sshd[18107]: Failed password for root from 198.51.100.23 port 30206 ssh2
+Dec  1 13:05:07 web01 sshd[18107]: Failed password for admin from 198.51.100.23 port 30207 ssh2
+Dec  1 13:05:09 web01 sshd[18109]: Failed password for root from 198.51.100.23 port 30208 ssh2
+Dec  1 13:05:10 web01 sshd[18110]: Failed password for root from 198.51.100.23 port 30209 ssh2
+Dec  1 13:05:11 web01 sshd[18111]: Failed password for admin from 198.51.100.23 port 30210 ssh2
+Dec  1 13:05:14 web01 sshd[18114]: Failed password for root from 198.51.100.23 port 30211 ssh2
+Dec  1 13:05:16 web01 sshd[18116]: Failed password for root from 198.51.100.23 port 30212 ssh2
+Dec  1 13:05:18 web01 sshd[18118]: Failed password for admin from 198.51.100.23 port 30213 ssh2
+Dec  1 13:05:19 web01 sshd[18119]: Failed password for root from 198.51.100.23 port 30214 ssh2
+Dec  1 13:05:20 web01 sshd[18120]: Failed password for root from 198.51.100.23 port 30215 ssh2
+Dec  1 13:05:22 web01 sshd[18122]: Failed password for admin from 198.51.100.23 port 30216 ssh2
+Dec  1 13:05:24 web01 sshd[18124]: Failed password for root from 198.51.100.23 port 30217 ssh2
+Dec  1 13:05:26 web01 sshd[18126]: Failed password for root from 198.51.100.23 port 30218 ssh2
+Dec  1 13:05:27 web01 sshd[18127]: Failed password for admin from 198.51.100.23 port 30219 ssh2
+Dec  1 13:05:29 web01 sshd[18129]: Failed password for root from 198.51.100.23 port 30220 ssh2
+Dec  1 13:05:32 web01 sshd[18132]: Failed password for root from 198.51.100.23 port 30221 ssh2
+Dec  1 13:05:35 web01 sshd[18135]: Failed password for admin from 198.51.100.23 port 30222 ssh2
+Dec  1 13:05:36 web01 sshd[18136]: Failed password for root from 198.51.100.23 port 30223 ssh2
+Dec  1 13:05:39 web01 sshd[18139]: Failed password for root from 198.51.100.23 port 30224 ssh2
+Dec  1 13:05:39 web01 sshd[18139]: Connection closed by authenticating user root 198.51.100.23 port 30224
+Dec  1 13:05:40 web01 sshd[18140]: Failed password for admin from 198.51.100.23 port 30225 ssh2
+Dec  1 13:05:42 web01 sshd[18142]: Failed password for root from 198.51.100.23 port 30226 ssh2
+Dec  1 13:05:45 web01 sshd[18145]: Failed password for root from 198.51.100.23 port 30227 ssh2
+Dec  1 13:05:48 web01 sshd[18148]: Failed password for admin from 198.51.100.23 port 30228 ssh2
+Dec  1 13:05:49 web01 sshd[18149]: Failed password for root from 198.51.100.23 port 30229 ssh2
+Dec  1 13:05:51 web01 sshd[18151]: Failed password for root from 198.51.100.23 port 30230 ssh2
+Dec  1 13:05:53 web01 sshd[18153]: Failed password for admin from 198.51.100.23 port 30231 ssh2
+Dec  1 13:05:55 web01 sshd[18155]: Failed password for root from 198.51.100.23 port 30232 ssh2
+Dec  1 13:05:55 web01 sshd[18155]: Failed password for root from 198.51.100.23 port 30233 ssh2
+Dec  1 13:05:56 web01 sshd[18156]: Failed password for admin from 198.51.100.23 port 30234 ssh2
+Dec  1 13:05:57 web01 sshd[18157]: Failed password for root from 198.51.100.23 port 30235 ssh2
+Dec  1 13:05:57 web01 sshd[18157]: Failed password for root from 198.51.100.23 port 30236 ssh2
+Dec  1 13:05:58 web01 sshd[18158]: Failed password for admin from 198.51.100.23 port 30237 ssh2
+Dec  1 13:05:58 web01 sshd[18158]: Failed password for root from 198.51.100.23 port 30238 ssh2
+Dec  1 13:06:00 web01 sshd[18160]: Failed password for root from 198.51.100.23 port 30239 ssh2
+Dec  1 13:06:02 web01 sshd[18162]: Failed password for admin from 198.51.100.23 port 30240 ssh2
+Dec  1 13:06:03 web01 sshd[18163]: Failed password for root from 198.51.100.23 port 30241 ssh2
+Dec  1 13:06:05 web01 sshd[18165]: Failed password for root from 198.51.100.23 port 30242 ssh2
+Dec  1 13:06:06 web01 sshd[18166]: Failed password for admin from 198.51.100.23 port 30243 ssh2
+Dec  1 13:06:06 web01 sshd[18166]: Failed password for root from 198.51.100.23 port 30244 ssh2
+Dec  1 13:06:06 web01 sshd[18166]: Failed password for root from 198.51.100.23 port 30245 ssh2
+Dec  1 13:06:09 web01 sshd[18169]: Failed password for admin from 198.51.100.23 port 30246 ssh2
+Dec  1 13:06:12 web01 sshd[18172]: Failed password for root from 198.51.100.23 port 30247 ssh2
+Dec  1 13:06:12 web01 sshd[18172]: Failed password for root from 198.51.100.23 port 30248 ssh2
+Dec  1 13:06:13 web01 sshd[18173]: Failed password for admin from 198.51.100.23 port 30249 ssh2
+Dec  1 13:06:13 web01 sshd[18173]: Connection closed by authenticating user admin 198.51.100.23 port 30249
+Dec  1 13:06:13 web01 sshd[18173]: Failed password for root from 198.51.100.23 port 30250 ssh2
+Dec  1 13:06:13 web01 sshd[18173]: Failed password for root from 198.51.100.23 port 30251 ssh2
+Dec  1 13:06:14 web01 sshd[18174]: Failed password for admin from 198.51.100.23 port 30252 ssh2
+Dec  1 13:06:14 web01 sshd[18174]: Failed password for root from 198.51.100.23 port 30253 ssh2
+Dec  1 13:06:16 web01 sshd[18176]: Failed password for root from 198.51.100.23 port 30254 ssh2
+Dec  1 13:06:17 web01 sshd[18177]: Failed password for admin from 198.51.100.23 port 30255 ssh2
+Dec  1 13:06:18 web01 sshd[18178]: Failed password for root from 198.51.100.23 port 30256 ssh2
+Dec  1 13:06:21 web01 sshd[18181]: Failed password for root from 198.51.100.23 port 30257 ssh2
+Dec  1 13:06:23 web01 sshd[18183]: Failed password for admin from 198.51.100.23 port 30258 ssh2
+Dec  1 13:06:24 web01 sshd[18184]: Failed password for root from 198.51.100.23 port 30259 ssh2
+Dec  1 13:06:26 web01 sshd[18186]: Failed password for root from 198.51.100.23 port 30260 ssh2
+Dec  1 13:06:27 web01 sshd[18187]: Failed password for admin from 198.51.100.23 port 30261 ssh2
+Dec  1 13:06:30 web01 sshd[18190]: Failed password for root from 198.51.100.23 port 30262 ssh2
+Dec  1 13:06:32 web01 sshd[18192]: Failed password for root from 198.51.100.23 port 30263 ssh2
+Dec  1 13:06:34 web01 sshd[18194]: Failed password for admin from 198.51.100.23 port 30264 ssh2
+Dec  1 13:06:36 web01 sshd[18196]: Failed password for root from 198.51.100.23 port 30265 ssh2
+Dec  1 13:06:37 web01 sshd[18197]: Failed password for root from 198.51.100.23 port 30266 ssh2
+Dec  1 13:06:39 web01 sshd[18199]: Failed password for admin from 198.51.100.23 port 30267 ssh2
+Dec  1 13:06:41 web01 sshd[18201]: Failed password for root from 198.51.100.23 port 30268 ssh2
+Dec  1 13:06:42 web01 sshd[18202]: Failed password for root from 198.51.100.23 port 30269 ssh2
+Dec  1 13:06:42 web01 sshd[18202]: Failed password for admin from 198.51.100.23 port 30270 ssh2
+Dec  1 13:06:42 web01 sshd[18202]: Failed password for root from 198.51.100.23 port 30271 ssh2
+Dec  1 13:06:45 web01 sshd[18205]: Failed password for root from 198.51.100.23 port 30272 ssh2
+Dec  1 13:06:47 web01 sshd[18207]: Failed password for admin from 198.51.100.23 port 30273 ssh2
+Dec  1 13:06:48 web01 sshd[18208]: Failed password for root from 198.51.100.23 port 30274 ssh2
+Dec  1 13:06:48 web01 sshd[18208]: Connection closed by authenticating user root 198.51.100.23 port 30274
+Dec  1 13:06:50 web01 sshd[18210]: Failed password for root from 198.51.100.23 port 30275 ssh2
+Dec  1 13:06:52 web01 sshd[18212]: Failed password for admin from 198.51.100.23 port 30276 ssh2
+Dec  1 13:06:54 web01 sshd[18214]: Failed password for root from 198.51.100.23 port 30277 ssh2
+Dec  1 13:06:57 web01 sshd[18217]: Failed password for root from 198.51.100.23 port 30278 ssh2
+Dec  1 13:06:57 web01 sshd[18217]: Failed password for admin from 198.51.100.23 port 30279 ssh2
+Dec  1 13:07:00 web01 sshd[18220]: Failed password for root from 198.51.100.23 port 30280 ssh2
+Dec  1 13:07:03 web01 sshd[18223]: Failed password for root from 198.51.100.23 port 30281 ssh2
+Dec  1 13:07:06 web01 sshd[18226]: Failed password for admin from 198.51.100.23 port 30282 ssh2
+Dec  1 13:07:06 web01 sshd[18226]: Failed password for root from 198.51.100.23 port 30283 ssh2
+Dec  1 13:07:06 web01 sshd[18226]: Failed password for root from 198.51.100.23 port 30284 ssh2
+Dec  1 13:07:08 web01 sshd[18228]: Failed password for admin from 198.51.100.23 port 30285 ssh2
+Dec  1 13:07:11 web01 sshd[18231]: Failed password for root from 198.51.100.23 port 30286 ssh2
+Dec  1 13:07:12 web01 sshd[18232]: Failed password for root from 198.51.100.23 port 30287 ssh2
+Dec  1 13:07:12 web01 sshd[18232]: Failed password for admin from 198.51.100.23 port 30288 ssh2
+Dec  1 13:07:13 web01 sshd[18233]: Failed password for root from 198.51.100.23 port 30289 ssh2
+Dec  1 13:07:14 web01 sshd[18234]: Failed password for root from 198.51.100.23 port 30290 ssh2
+Dec  1 13:07:15 web01 sshd[18235]: Failed password for admin from 198.51.100.23 port 30291 ssh2
+Dec  1 13:07:17 web01 sshd[18237]: Failed password for root from 198.51.100.23 port 30292 ssh2
+Dec  1 13:07:19 web01 sshd[18239]: Failed password for root from 198.51.100.23 port 30293 ssh2
+Dec  1 13:07:20 web01 sshd[18240]: Failed password for admin from 198.51.100.23 port 30294 ssh2
+Dec  1 13:07:22 web01 sshd[18242]: Failed password for root from 198.51.100.23 port 30295 ssh2
+Dec  1 13:07:23 web01 sshd[18243]: Failed password for root from 198.51.100.23 port 30296 ssh2
+Dec  1 13:07:24 web01 sshd[18244]: Failed password for admin from 198.51.100.23 port 30297 ssh2
+Dec  1 13:07:26 web01 sshd[18246]: Failed password for root from 198.51.100.23 port 30298 ssh2
+Dec  1 13:07:27 web01 sshd[18247]: Failed password for root from 198.51.100.23 port 30299 ssh2
+Dec  1 13:07:27 web01 sshd[18247]: Connection closed by authenticating user root 198.51.100.23 port 30299
+Dec  1 13:07:27 web01 sshd[18247]: Failed password for admin from 198.51.100.23 port 30300 ssh2
+Dec  1 13:07:29 web01 sshd[18249]: Failed password for root from 198.51.100.23 port 30301 ssh2
+Dec  1 13:07:31 web01 sshd[18251]: Failed password for root from 198.51.100.23 port 30302 ssh2
+Dec  1 13:07:31 web01 sshd[18251]: Failed password for admin from 198.51.100.23 port 30303 ssh2
+Dec  1 13:07:31 web01 sshd[18251]: Failed password for root from 198.51.100.23 port 30304 ssh2
+Dec  1 13:07:34 web01 sshd[18254]: Failed password for root from 198.51.100.23 port 30305 ssh2
+-- MARK --
+Dec  1 13:07:36 web01 sshd[18256]: Failed password for admin from 198.51.100.23 port 30306 ssh2
+Dec  1 13:07:36 web01 sshd[18256]: Failed password for root from 198.51.100.23 port 30307 ssh2
+Dec  1 13:07:36 web01 sshd[18256]: Failed password for root from 198.51.100.23 port 30308 ssh2
+Dec  1 13:07:37 web01 sshd[18257]: Failed password for admin from 198.51.100.23 port 30309 ssh2
+Dec  1 13:07:38 web01 sshd[18258]: Failed password for root from 198.51.100.23 port 30310 ssh2
+Dec  1 13:07:40 web01 sshd[18260]: Failed password for root from 198.51.100.23 port 30311 ssh2
+Dec  1 13:07:42 web01 sshd[18262]: Failed password for admin from 198.51.100.23 port 30312 ssh2
+Dec  1 13:07:44 web01 sshd[18264]: Failed password for root from 198.51.100.23 port 30313 ssh2
+Dec  1 13:07:45 web01 sshd[18265]: Failed password for root from 198.51.100.23 port 30314 ssh2
+Dec  1 13:07:47 web01 sshd[18267]: Failed password for admin from 198.51.100.23 port 30315 ssh2
+Dec  1 13:07:47 web01 sshd[18267]: Failed password for root from 198.51.100.23 port 30316 ssh2
+Dec  1 13:07:48 web01 sshd[18268]: Failed password for root from 198.51.100.23 port 30317 ssh2
+Dec  1 13:07:50 web01 sshd[18270]: Failed password for admin from 198.51.100.23 port 30318 ssh2
+Dec  1 13:07:50 web01 sshd[18270]: Failed password for root from 198.51.100.23 port 30319 ssh2
+Dec  1 13:07:52 web01 sshd[18272]: Failed password for root from 198.51.100.23 port 30320 ssh2
+Dec  1 13:07:53 web01 sshd[18273]: Failed password for admin from 198.51.100.23 port 30321 ssh2
+Dec  1 13:07:55 web01 sshd[18275]: Failed password for root from 198.51.100.23 port 30322 ssh2
+Dec  1 13:07:56 web01 sshd[18276]: Failed password for root from 198.51.100.23 port 30323 ssh2
+Dec  1 13:07:58 web01 sshd[18278]: Failed password for admin from 198.51.100.23 port 30324 ssh2
+Dec  1 13:07:58 web01 sshd[18278]: Connection closed by authenticating user admin 198.51.100.23 port 30324
+Dec  1 13:08:01 web01 sshd[18281]: Failed password for root from 198.51.100.23 port 30325 ssh2
+Dec  1 13:08:04 web01 sshd[18284]: Failed password for root from 198.51.100.23 port 30326 ssh2
+Dec  1 13:08:06 web01 sshd[18286]: Failed password for admin from 198.51.100.23 port 30327 ssh2
+Dec  1 13:08:09 web01 sshd[18289]: Failed password for root from 198.51.100.23 port 30328 ssh2
+Dec  1 13:08:12 web01 sshd[18292]: Failed password for root from 198.51.100.23 port 30329 ssh2
+Dec  1 13:08:14 web01 sshd[18294]: Failed password for admin from 198.51.100.23 port 30330 ssh2
+Dec  1 13:08:15 web01 sshd[18295]: Failed password for root from 198.51.100.23 port 30331 ssh2
+Dec  1 13:08:16 web01 sshd[18296]: Failed password for root from 198.51.100.23 port 30332 ssh2
+Dec  1 13:08:17 web01 sshd[18297]: Failed password for admin from 198.51.100.23 port 30333 ssh2
+Dec  1 13:08:18 web01 sshd[18298]: Failed password for root from 198.51.100.23 port 30334 ssh2
+Dec  1 13:08:18 web01 sshd[18298]: Failed password for root from 198.51.100.23 port 30335 ssh2
+Dec  1 13:08:20 web01 sshd[18300]: Failed password for admin from 198.51.100.23 port 30336 ssh2
+Dec  1 13:08:23 web01 sshd[18303]: Failed password for root from 198.51.100.23 port 30337 ssh2
+Dec  1 13:08:25 web01 sshd[18305]: Failed password for root from 198.51.100.23 port 30338 ssh2
+Dec  1 13:08:25 web01 sshd[18305]: Failed password for admin from 198.51.100.23 port 30339 ssh2
+Dec  1 13:58:32 web01 sshd[21312]: Accepted publickey for dewi from 192.0.2.58 port 49129 ssh2: ED25519 SHA256:contohsidikjari
+Dec  1 13:58:33 web01 sshd[21313]: pam_unix(sshd:session): session opened for user dewi(uid=1001)
+Dec  1 14:01:42 web01 sudo[21502]: budi : TTY=pts/0 ; USER=root ; COMMAND=/usr/bin/apt update
+Dec  1 14:17:00 web01 CRON[22420]: pam_unix(cron:session): session opened for user root
+Dec  1 14:23:32 web01 sudo[22812]: budi : TTY=pts/0 ; USER=root ; COMMAND=/usr/bin/apt update
+Dec  1 14:26:18 web01 sshd[22978]: Accepted publickey for andi from 192.0.2.47 port 58346 ssh2: ED25519 SHA256:contohsidikjari
+Dec  1 14:26:19 web01 sshd[22979]: pam_unix(sshd:session): session opened for user andi(uid=1001)
+Dec  1 14:30:49 web01 sshd[23249]: Accepted password for andi from 192.0.2.47 port 46883 ssh2
+Dec  1 14:30:50 web01 sshd[23250]: pam_unix(sshd:session): session opened for user andi(uid=1001)
+Dec  1 14:57:50 web01 sshd[24870]: Accepted password for dewi from 192.0.2.58 port 41268 ssh2
+Dec  1 14:57:51 web01 sshd[24871]: pam_unix(sshd:session): session opened for user dewi(uid=1001)
+Dec  1 15:16:33 web01 sudo[25993]: budi : TTY=pts/0 ; USER=root ; COMMAND=/usr/bin/apt update
+Dec  1 15:30:20 web01 sshd[26820]: Accepted publickey for andi from 192.0.2.47 port 40812 ssh2: ED25519 SHA256:contohsidikjari
+Dec  1 15:30:21 web01 sshd[26821]: pam_unix(sshd:session): session opened for user andi(uid=1001)
+Dec  1 15:42:39 web01 sshd[27559]: Failed password for budi from 192.0.2.21 port 49066 ssh2
+Dec  1 15:42:45 web01 sshd[27565]: Failed password for budi from 192.0.2.21 port 49066 ssh2
+Dec  1 15:42:59 web01 sshd[27579]: Accepted password for budi from 192.0.2.21 port 49066 ssh2
+Dec  1 15:43:00 web01 sshd[27580]: pam_unix(sshd:session): session opened for user budi(uid=1001)
+Dec  1 16:17:00 web01 CRON[29620]: pam_unix(cron:session): session opened for user root
+Dec  1 17:16:24 web01 sudo[3184]: budi : TTY=pts/0 ; USER=root ; COMMAND=/usr/bin/apt update
+Dec  1 17:45:41 web01 sudo[4941]: budi : TTY=pts/0 ; USER=root ; COMMAND=/usr/bin/apt update
+Dec  1 17:55:55 web01 sshd[5555]: Accepted password for sari from 192.0.2.34 port 41180 ssh2
+Dec  1 17:55:56 web01 sshd[5556]: pam_unix(sshd:session): session opened for user sari(uid=1001)
+Dec  1 18:17:00 web01 CRON[6820]: pam_unix(cron:session): session opened for user root
+Dec  1 20:17:00 web01 CRON[14020]: pam_unix(cron:session): session opened for user root
+Dec  1 22:17:00 web01 CRON[21220]: pam_unix(cron:session): session opened for user root
+Dec  2 00:17:00 web01 CRON[2020]: pam_unix(cron:session): session opened for user root
+Dec  2 02:17:00 web01 CRON[9220]: pam_unix(cron:session): session opened for user root
+Dec  2 04:17:00 web01 CRON[16420]: pam_unix(cron:session): session opened for user root
+Dec  2 06:17:00 web01 CRON[23620]: pam_unix(cron:session): session opened for user root
+Dec  2 08:17:00 web01 CRON[30820]: pam_unix(cron:session): session opened for user root
+Dec  2 08:41:47 web01 sshd[2307]: Accepted publickey for budi from 192.0.2.21 port 43552 ssh2: ED25519 SHA256:contohsidikjari
+Dec  2 08:41:48 web01 sshd[2308]: pam_unix(sshd:session): session opened for user budi(uid=1001)
+Dec  2 10:17:00 web01 CRON[8020]: pam_unix(cron:session): session opened for user root
+Dec  2 11:53:25 web01 sudo[13805]: budi : TTY=pts/0 ; USER=root ; COMMAND=/usr/bin/apt update
+Dec  2 12:17:00 web01 CRON[15220]: pam_unix(cron:session): session opened for user root
+Dec  2 12:45:18 web01 sshd[16918]: Accepted publickey for budi from 192.0.2.21 port 45851 ssh2: ED25519 SHA256:contohsidikjari
+Dec  2 12:45:19 web01 sshd[16919]: pam_unix(sshd:session): session opened for user budi(uid=1001)
+Dec  2 13:28:01 web01 sshd[19481]: Accepted publickey for andi from 192.0.2.47 port 56617 ssh2: ED25519 SHA256:contohsidikjari
+Dec  2 13:28:02 web01 sshd[19482]: pam_unix(sshd:session): session opened for user andi(uid=1001)
+Dec  2 13:28:43 web01 sshd[19523]: Accepted password for dewi from 192.0.2.58 port 53306 ssh2
+Dec  2 13:28:44 web01 sshd[19524]: pam_unix(sshd:session): session opened for user dewi(uid=1001)
+Dec  2 13:31:54 web01 sshd[19714]: Accepted publickey for dewi from 192.0.2.58 port 49401 ssh2: ED25519 SHA256:contohsidikjari
+Dec  2 13:31:55 web01 sshd[19715]: pam_unix(sshd:session): session opened for user dewi(uid=1001)
+Dec  2 13:56:16 web01 sshd[21176]: Accepted password for andi from 192.0.2.47 port 53185 ssh2
+Dec  2 13:56:17 web01 sshd[21177]: pam_unix(sshd:session): session opened for user andi(uid=1001)
+Dec  2 14:17:00 web01 CRON[22420]: pam_unix(cron:session): session opened for user root
+Dec  2 14:37:49 web01 sshd[23669]: Failed password for sari from 192.0.2.34 port 54132 ssh2
+Dec  2 14:37:55 web01 sshd[23675]: Failed password for sari from 192.0.2.34 port 54132 ssh2
+Dec  2 14:38:09 web01 sshd[23689]: Accepted publickey for sari from 192.0.2.34 port 54132 ssh2: ED25519 SHA256:contohsidikjari
+Dec  2 14:38:10 web01 sshd[23690]: pam_unix(sshd:session): session opened for user sari(uid=1001)
+Dec  2 15:00:44 web01 sshd[25044]: Accepted password for sari from 192.0.2.34 port 58893 ssh2
+Dec  2 15:00:45 web01 sshd[25045]: pam_unix(sshd:session): session opened for user sari(uid=1001)
+Dec  2 15:39:14 web01 sshd[27354]: Accepted password for dewi from 192.0.2.58 port 52423 ssh2
+Dec  2 15:39:15 web01 sshd[27355]: pam_unix(sshd:session): session opened for user dewi(uid=1001)
+Dec  2 15:56:17 web01 sshd[28377]: Accepted password for sari from 192.0.2.34 port 40055 ssh2
+Dec  2 15:56:18 web01 sshd[28378]: pam_unix(sshd:session): session opened for user sari(uid=1001)
+Dec  2 15:56:39 web01 sshd[28399]: Accepted password for sari from 192.0.2.34 port 59864 ssh2
+Dec  2 15:56:40 web01 sshd[28400]: pam_unix(sshd:session): session opened for user sari(uid=1001)
+Dec  2 16:02:32 web01 sudo[28752]: budi : TTY=pts/0 ; USER=root ; COMMAND=/usr/bin/apt update
+Dec  2 16:02:57 web01 sudo[28777]: budi : TTY=pts/0 ; USER=root ; COMMAND=/usr/bin/apt update
+Dec  2 16:17:00 web01 CRON[29620]: pam_unix(cron:session): session opened for user root
+Dec  2 16:27:53 web01 sudo[30273]: budi : TTY=pts/0 ; USER=root ; COMMAND=/usr/bin/apt update
+Dec  2 16:36:50 web01 sudo[30810]: budi : TTY=pts/0 ; USER=root ; COMMAND=/usr/bin/apt update
+Dec  2 17:18:20 web01 sudo[3300]: budi : TTY=pts/0 ; USER=root ; COMMAND=/usr/bin/apt update
+Dec  2 18:17:00 web01 CRON[6820]: pam_unix(cron:session): session opened for user root
+Dec  2 20:17:00 web01 CRON[14020]: pam_unix(cron:session): session opened for user root
+Dec  2 22:17:00 web01 CRON[21220]: pam_unix(cron:session): session opened for user root
+Dec  3 00:17:00 web01 CRON[2020]: pam_unix(cron:session): session opened for user root
+Dec  3 02:17:00 web01 CRON[9220]: pam_unix(cron:session): session opened for user root
+Dec  3 04:17:00 web01 CRON[16420]: pam_unix(cron:session): session opened for user root
+Dec  3 06:17:00 web01 CRON[23620]: pam_unix(cron:session): session opened for user root
+Dec  3 08:17:00 web01 CRON[30820]: pam_unix(cron:session): session opened for user root
+Dec  3 08:54:51 web01 sshd[3091]: Accepted password for andi from 192.0.2.47 port 58265 ssh2
+Dec  3 08:54:52 web01 sshd[3092]: pam_unix(sshd:session): session opened for user andi(uid=1001)
+Dec  3 09:28:00 web01 sudo[5080]: budi : TTY=pts/0 ; USER=root ; COMMAND=/usr/bin/apt update
+Dec  3 09:32:37 web01 sshd[5357]: Accepted publickey for budi from 192.0.2.21 port 49299 ssh2: ED25519 SHA256:contohsidikjari
+Dec  3 09:32:38 web01 sshd[5358]: pam_unix(sshd:session): session opened for user budi(uid=1001)
+Dec  3 09:42:00 web01 sshd[5920]: Accepted password for budi from 192.0.2.21 port 47696 ssh2
+Dec  3 09:42:01 web01 sshd[5921]: pam_unix(sshd:session): session opened for user budi(uid=1001)
+Dec  3 09:56:25 web01 sshd[6785]: Accepted publickey for andi from 192.0.2.47 port 53931 ssh2: ED25519 SHA256:contohsidikjari
+Dec  3 09:56:26 web01 sshd[6786]: pam_unix(sshd:session): session opened for user andi(uid=1001)
+Dec  3 10:17:00 web01 CRON[8020]: pam_unix(cron:session): session opened for user root
+Dec  3 10:25:38 web01 sshd[8538]: Accepted publickey for dewi from 192.0.2.58 port 55225 ssh2: ED25519 SHA256:contohsidikjari
+Dec  3 10:25:39 web01 sshd[8539]: pam_unix(sshd:session): session opened for user dewi(uid=1001)
+Dec  3 10:31:08 web01 sudo[8868]: budi : TTY=pts/0 ; USER=root ; COMMAND=/usr/bin/apt update
+Dec  3 10:53:50 web01 sshd[10230]: Accepted password for dewi from 192.0.2.58 port 55554 ssh2
+Dec  3 10:53:51 web01 sshd[10231]: pam_unix(sshd:session): session opened for user dewi(uid=1001)
+Dec  3 11:37:30 web01 sshd[12850]: Failed password for budi from 192.0.2.21 port 44828 ssh2
+Dec  3 11:37:50 web01 sshd[12870]: Accepted publickey for budi from 192.0.2.21 port 44828 ssh2: ED25519 SHA256:contohsidikjari
+Dec  3 11:37:51 web01 sshd[12871]: pam_unix(sshd:session): session opened for user budi(uid=1001)
+Dec  3 12:17:00 web01 CRON[15220]: pam_unix(cron:session): session opened for user root
+Dec  3 12:56:47 web01 sudo[17607]: budi : TTY=pts/0 ; USER=root ; COMMAND=/usr/bin/apt update
+Dec  3 12:59:56 web01 sshd[17796]: Failed password for dewi from 192.0.2.58 port 54413 ssh2
+Dec  3 13:00:02 web01 sshd[17802]: Failed password for dewi from 192.0.2.58 port 54413 ssh2
+Dec  3 13:00:16 web01 sshd[17816]: Accepted password for dewi from 192.0.2.58 port 54413 ssh2
+Dec  3 13:00:17 web01 sshd[17817]: pam_unix(sshd:session): session opened for user dewi(uid=1001)
+Dec  3 13:02:53 web01 sshd[17973]: Accepted password for dewi from 192.0.2.58 port 57081 ssh2
+Dec  3 13:02:54 web01 sshd[17974]: pam_unix(sshd:session): session opened for user dewi(uid=1001)
+Dec  3 13:49:12 web01 sudo[20752]: budi : TTY=pts/0 ; USER=root ; COMMAND=/usr/bin/apt update
+Dec  3 14:06:50 web01 sudo[21810]: budi : TTY=pts/0 ; USER=root ; COMMAND=/usr/bin/apt update
+Dec  3 14:17:00 web01 CRON[22420]: pam_unix(cron:session): session opened for user root
+Dec  3 14:59:24 web01 sshd[24964]: Accepted password for sari from 192.0.2.34 port 56199 ssh2
+Dec  3 14:59:25 web01 sshd[24965]: pam_unix(sshd:session): session opened for user sari(uid=1001)
+Dec  3 16:03:24 web01 sshd[28804]: Accepted publickey for dewi from 192.0.2.58 port 56540 ssh2: ED25519 SHA256:contohsidikjari
+Dec  3 16:03:25 web01 sshd[28805]: pam_unix(sshd:session): session opened for user dewi(uid=1001)
+Dec  3 16:17:00 web01 CRON[29620]: pam_unix(cron:session): session opened for user root
+Dec  3 16:17:26 web01 sshd[29646]: Accepted password for sari from 192.0.2.34 port 53580 ssh2
+Dec  3 16:17:27 web01 sshd[29647]: pam_unix(sshd:session): session opened for user sari(uid=1001)
+Dec  3 17:49:59 web01 sudo[5199]: budi : TTY=pts/0 ; USER=root ; COMMAND=/usr/bin/apt update
+Dec  3 18:17:00 web01 CRON[6820]: pam_unix(cron:session): session opened for user root
+Dec  3 20:17:00 web01 CRON[14020]: pam_unix(cron:session): session opened for user root
+Dec  3 22:17:00 web01 CRON[21220]: pam_unix(cron:session): session opened for user root
+Dec  4 00:17:00 web01 CRON[2020]: pam_unix(cron:session): session opened for user root
+Dec  4 02:17:00 web01 CRON[9220]: pam_unix(cron:session): session opened for user root
+Dec  4 04:17:00 web01 CRON[16420]: pam_unix(cron:session): session opened for user root
+Dec  4 06:17:00 web01 CRON[23620]: pam_unix(cron:session): session opened for user root
+Dec  4 08:17:00 web01 CRON[30820]: pam_unix(cron:session): session opened for user root
+Dec  4 08:21:10 web01 sudo[1070]: budi : TTY=pts/0 ; USER=root ; COMMAND=/usr/bin/apt update
+Dec  4 08:21:20 web01 sshd[1080]: Accepted password for sari from 192.0.2.34 port 58864 ssh2
+Dec  4 08:21:21 web01 sshd[1081]: pam_unix(sshd:session): session opened for user sari(uid=1001)
+Dec  4 08:31:42 web01 sshd[1702]: Accepted publickey for sari from 192.0.2.34 port 52742 ssh2: ED25519 SHA256:contohsidikjari
+Dec  4 08:31:43 web01 sshd[1703]: pam_unix(sshd:session): session opened for user sari(uid=1001)
+Dec  4 09:10:09 web01 sshd[4009]: Accepted publickey for budi from 192.0.2.21 port 53594 ssh2: ED25519 SHA256:contohsidikjari
+Dec  4 09:10:10 web01 sshd[4010]: pam_unix(sshd:session): session opened for user budi(uid=1001)
+Dec  4 09:29:27 web01 sudo[5167]: budi : TTY=pts/0 ; USER=root ; COMMAND=/usr/bin/apt update
+Dec  4 09:31:41 web01 sshd[5301]: Failed password for andi from 192.0.2.47 port 54044 ssh2
+Dec  4 09:31:47 web01 sshd[5307]: Failed password for andi from 192.0.2.47 port 54044 ssh2
+Dec  4 09:32:01 web01 sshd[5321]: Accepted password for andi from 192.0.2.47 port 54044 ssh2
+Dec  4 09:32:02 web01 sshd[5322]: pam_unix(sshd:session): session opened for user andi(uid=1001)
+Dec  4 10:17:00 web01 CRON[8020]: pam_unix(cron:session): session opened for user root
+Dec  4 12:12:35 web01 sshd[14955]: Accepted password for budi from 192.0.2.21 port 52551 ssh2
+Dec  4 12:12:36 web01 sshd[14956]: pam_unix(sshd:session): session opened for user budi(uid=1001)
+Dec  4 12:17:00 web01 CRON[15220]: pam_unix(cron:session): session opened for user root
+Dec  4 12:35:32 web01 sudo[16332]: budi : TTY=pts/0 ; USER=root ; COMMAND=/usr/bin/apt update
+Dec  4 12:44:09 web01 sshd[16849]: Accepted publickey for dewi from 192.0.2.58 port 52422 ssh2: ED25519 SHA256:contohsidikjari
+Dec  4 12:44:10 web01 sshd[16850]: pam_unix(sshd:session): session opened for user dewi(uid=1001)
+Dec  4 13:03:55 web01 sudo[18035]: budi : TTY=pts/0 ; USER=root ; COMMAND=/usr/bin/apt update
+Dec  4 13:57:00 web01 sshd[21220]: Accepted publickey for dewi from 192.0.2.58 port 51059 ssh2: ED25519 SHA256:contohsidikjari
+Dec  4 13:57:01 web01 sshd[21221]: pam_unix(sshd:session): session opened for user dewi(uid=1001)
+Dec  4 14:17:00 web01 CRON[22420]: pam_unix(cron:session): session opened for user root
+Dec  4 14:24:12 web01 sshd[22852]: Accepted publickey for sari from 192.0.2.34 port 49784 ssh2: ED25519 SHA256:contohsidikjari
+Dec  4 14:24:13 web01 sshd[22853]: pam_unix(sshd:session): session opened for user sari(uid=1001)
+Dec  4 15:10:22 web01 sshd[25622]: Accepted password for andi from 192.0.2.47 port 59395 ssh2
+Dec  4 15:10:23 web01 sshd[25623]: pam_unix(sshd:session): session opened for user andi(uid=1001)
+Dec  4 15:34:08 web01 sshd[27048]: Accepted publickey for budi from 192.0.2.21 port 42040 ssh2: ED25519 SHA256:contohsidikjari
+Dec  4 15:34:09 web01 sshd[27049]: pam_unix(sshd:session): session opened for user budi(uid=1001)
+Dec  4 15:40:27 web01 sudo[27427]: budi : TTY=pts/0 ; USER=root ; COMMAND=/usr/bin/apt update
+Dec  4 16:17:00 web01 CRON[29620]: pam_unix(cron:session): session opened for user root
+Dec  4 16:30:30 web01 sshd[30430]: Accepted password for andi from 192.0.2.47 port 44182 ssh2
+Dec  4 16:30:31 web01 sshd[30431]: pam_unix(sshd:session): session opened for user andi(uid=1001)
+Dec  4 16:33:42 web01 sudo[30622]: budi : TTY=pts/0 ; USER=root ; COMMAND=/usr/bin/apt update
+Dec  4 16:53:16 web01 sshd[1796]: Accepted publickey for sari from 192.0.2.34 port 47190 ssh2: ED25519 SHA256:contohsidikjari
+Dec  4 16:53:17 web01 sshd[1797]: pam_unix(sshd:session): session opened for user sari(uid=1001)
+Dec  4 17:47:52 web01 sshd[5072]: Accepted password for sari from 192.0.2.34 port 57895 ssh2
+Dec  4 17:47:53 web01 sshd[5073]: pam_unix(sshd:session): session opened for user sari(uid=1001)
+Dec  4 18:17:00 web01 CRON[6820]: pam_unix(cron:session): session opened for user root
+Dec  4 20:17:00 web01 CRON[14020]: pam_unix(cron:session): session opened for user root
+Dec  4 22:17:00 web01 CRON[21220]: pam_unix(cron:session): session opened for user root

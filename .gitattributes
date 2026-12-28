@@ -1,0 +1,6 @@
+# Akhiran baris LF di semua OS supaya golden file dan data contoh identik.
+* text=auto eol=lf
+*.gif binary
+*.png binary
+# CSV contoh memang memakai CRLF seperti export Windows: jangan diubah.
+data/sample/*.csv -text

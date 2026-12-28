@@ -1,0 +1,20 @@
+id: LL-009
+title: Probing Path Sensitif
+severity: medium
+description: Akses ke file rahasia atau halaman admin yang umum menjadi sasaran.
+mitre: [T1190]
+type: match
+filter:
+  source_type: nginx
+  # Hanya bagian path (sebelum "?") yang diperiksa, sehingga
+  # "/search?q=/.env" tidak ikut memicu.
+  http_path:
+    regex: '(?i)^[^?]*/(\.env|\.git|\.aws|\.ssh|wp-login\.php|xmlrpc\.php|phpmyadmin|server-status|actuator)(?![\w-])'
+group_by: src_ip
+window: 10m
+false_positives:
+  - Admin WordPress atau phpMyAdmin yang memang dipakai secara sah
+  - Scanner keamanan internal (masukkan ke allowlist)
+response:
+  - Periksa apakah ada request yang dijawab 200 (file benar-benar terekspos)
+  - Blokir akses ke file tersembunyi di konfigurasi web server

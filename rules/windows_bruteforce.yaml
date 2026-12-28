@@ -1,0 +1,19 @@
+id: LL-006
+title: Windows Brute Force
+severity: high
+description: Banyak logon gagal (Event ID 4625) untuk satu IP, atau satu akun bila IP kosong.
+mitre: [T1110]
+type: threshold
+filter:
+  source_type: winevent
+  event_type: auth_failure
+group_by: src_ip
+fallback_group_by: username
+window: 2m
+threshold: 5
+false_positives:
+  - Service atau scheduled task dengan password kedaluwarsa
+  - Drive jaringan yang menyimpan kredensial lama
+response:
+  - Blokir IP sumber atau batasi akses RDP/SMB lewat VPN
+  - Aktifkan account lockout policy

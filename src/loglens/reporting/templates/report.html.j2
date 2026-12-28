@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+{# Lapisan pertahanan kedua: tidak ada script atau koneksi keluar yang diizinkan. #}
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Laporan loglens</title>
+<style>
+  body { font: 15px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; color: #191919;
+         background: #f7f7f7; margin: 0; }
+  main { max-width: 960px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { margin: 0 0 4px; font-size: 26px; }
+  h2 { font-size: 19px; margin: 36px 0 12px; }
+  h3 { font-size: 16px; margin: 0 0 8px; }
+  .muted { color: #666; }
+  .card { background: #fff; border: 1px solid #e3e3e3; border-radius: 8px; padding: 18px 20px;
+          margin-bottom: 14px; }
+  .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 12px;
+          margin-top: 20px; }
+  .kpi { background: #fff; border: 1px solid #e3e3e3; border-radius: 8px; padding: 12px 16px; }
+  .kpi b { display: block; font-size: 24px; }
+  .wrap { overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; background: #fff; font-size: 14px; }
+  th, td { text-align: left; padding: 7px 10px; border-bottom: 1px solid #e7e7e7;
+           vertical-align: top; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .badge { display: inline-block; border-radius: 4px; padding: 1px 8px; font-size: 12px;
+           font-weight: 700; color: #fff; }
+  .critical { background: #b92a2b; } .high { background: #b4501c; }
+  .medium { background: #fbb315; color: #191919; } .low { background: #1b64be; }
+  pre { background: #f4f4f4; border-radius: 6px; padding: 10px 12px; font-size: 12.5px;
+        white-space: pre-wrap; overflow-wrap: anywhere; }
+  td, li, p { overflow-wrap: anywhere; }
+  img { max-width: 100%; height: auto; display: block; }
+  @media print { body { background: #fff; } .card { break-inside: avoid; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>Laporan loglens</h1>
+  <div class="muted">Dibuat {{ report.generated_at | human_time }} &middot; zona waktu {{ report.timezone }} &middot; loglens {{ report.version }}</div>
+
+  <div class="kpis">
+    <div class="kpi"><span class="muted">Event</span><b>{{ "{:,}".format(report.statistics.events) }}</b></div>
+    <div class="kpi"><span class="muted">Temuan</span><b>{{ report.summary.total_findings }}</b></div>
+    <div class="kpi"><span class="muted">Critical</span><b>{{ report.summary.by_severity.critical }}</b></div>
+    <div class="kpi"><span class="muted">High</span><b>{{ report.summary.by_severity.high }}</b></div>
+    <div class="kpi"><span class="muted">Baris gagal parse</span><b>{{ "{:,}".format(report.statistics.records_unparsed) }}</b></div>
+  </div>
+
+  <h2>Ringkasan eksekutif</h2>
+  <div class="card">{{ executive }}</div>
+
+  <h2>Temuan</h2>
+  {% if report.findings %}
+  <div class="wrap"><table>
+    <tr><th>#</th><th>Severity</th><th>Aturan</th><th>Entitas</th><th>Mulai</th><th>Selesai</th><th class="num">Event</th></tr>
+    {% for f in report.findings %}
+    <tr>
+      <td>{{ loop.index }}</td>
+      <td><span class="badge {{ f.severity }}">{{ f.severity | upper }}</span></td>
+      <td>{{ f.rule_id }} {{ f.title }}</td>
+      <td>{{ f.entity }}</td>
+      <td>{{ f.first_seen | human_time }}</td>
+      <td>{{ f.last_seen | human_time }}</td>
+      <td class="num">{{ "{:,}".format(f.event_count) }}</td>
+    </tr>
+    {% endfor %}
+  </table></div>
+  {% else %}
+  <div class="card">Tidak ada temuan.</div>
+  {% endif %}
+
+  {% if charts %}
+  <h2>Grafik</h2>
+  {% for name, data in charts.items() %}
+  <div class="card"><img alt="Grafik {{ name }}" src="data:image/png;base64,{{ data }}"></div>
+  {% endfor %}
+  {% endif %}
+
+  {% if report.findings %}
+  <h2>Detail temuan</h2>
+  {% for f in report.findings %}
+  <section class="card">
+    <h3><span class="badge {{ f.severity }}">{{ f.severity | upper }}</span> {{ f.rule_id }} {{ f.title }}</h3>
+    <p>{{ f.description }}</p>
+    <ul>
+      <li><b>Entitas:</b> {{ f.entity }}</li>
+      {% if f.usernames %}<li><b>Akun:</b> {{ f.usernames[:10] | join(", ") }}</li>{% endif %}
+      <li><b>Waktu:</b> {{ f.first_seen | human_time }} &rarr; {{ f.last_seen | human_time }}</li>
+      <li><b>Detail:</b> {{ f.detail }}</li>
+      <li><b>MITRE ATT&amp;CK:</b>
+        {% for t in f.mitre %}<a href="{{ t | mitre_url }}" rel="noreferrer">{{ t }}</a>{% if not loop.last %}, {% endif %}{% endfor %}
+      </li>
+    </ul>
+    <b>Bukti</b>
+<pre>{% for e in f.evidence %}{{ e.file }}:{{ e.line }}  {{ e.raw }}
+{% endfor %}</pre>
+    <b>Kemungkinan false positive</b>
+    <ul>{% for item in f.false_positives %}<li>{{ item }}</li>{% endfor %}</ul>
+    {% if f.response %}
+    <b>Saran respons</b>
+    <ul>{% for item in f.response %}<li>{{ item }}</li>{% endfor %}</ul>
+    {% endif %}
+  </section>
+  {% endfor %}
+  {% endif %}
+
+  <h2>Statistik proses</h2>
+  <div class="wrap"><table>
+    <tr><th>File</th><th>Tipe</th><th class="num">Dibaca</th><th class="num">Di-parse</th><th class="num">Diabaikan</th><th class="num">Gagal</th></tr>
+    {% for f in report.files %}
+    <tr><td>{{ f.name }}</td><td>{{ f.log_type }}</td><td class="num">{{ "{:,}".format(f.records) }}</td><td class="num">{{ "{:,}".format(f.parsed) }}</td><td class="num">{{ "{:,}".format(f.ignored) }}</td><td class="num">{{ "{:,}".format(f.unparsed) }}</td></tr>
+    {% endfor %}
+  </table></div>
+  <p class="muted">Durasi analisis {{ report.statistics.duration_seconds }} detik. Event di-allowlist: {{ report.statistics.allowlisted_events }}.</p>
+
+  {% if report.notes %}
+  <h2>Catatan dan asumsi</h2>
+  <ul>{% for note in report.notes %}<li>{{ note }}</li>{% endfor %}</ul>
+  {% endif %}
+</main>
+</body>
+</html>

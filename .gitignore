@@ -1,0 +1,25 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Laporan dan log asli berisi data sensitif: jangan ikut di-commit.
+reports/
+*.log
+*.log.gz
+*.evtx
+security*.csv
+allowlist.yaml
+.streamlit/secrets.toml
+
+# Kecuali data sintetis.
+!data/sample/*

@@ -1,0 +1,19 @@
+id: LL-001
+title: SSH Brute Force
+severity: high
+description: Banyak login SSH gagal dari satu IP dalam waktu singkat.
+mitre: [T1110.001]
+type: threshold
+filter:
+  source_type: ssh
+  event_type: auth_failure
+group_by: src_ip
+window: 2m
+threshold: 5
+false_positives:
+  - Pengguna lupa password berulang kali dari satu IP kantor (NAT)
+  - Skrip otomatisasi dengan kredensial kedaluwarsa
+response:
+  - Blokir IP di firewall atau pasang fail2ban
+  - Matikan login password SSH, gunakan kunci publik
+  - Periksa apakah IP yang sama pernah berhasil login (lihat LL-002)

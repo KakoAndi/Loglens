@@ -1,0 +1,1261 @@
+Keywords,Date and Time,Source,Event ID,Task Category
+Audit Success,11/30/2026 12:09:00 AM,Microsoft-Windows-Security-Auditing,4624,Logon,"An account was successfully logged on.
+
+Subject:
+	Account Name:		-
+
+Logon Information:
+	Logon Type:		5
+
+New Logon:
+	Account Name:		SYSTEM
+	Account Domain:		CONTOH
+
+Network Information:
+	Source Network Address:	-
+	Source Port:		50000"
+Audit Success,11/30/2026 12:09:00 AM,Microsoft-Windows-Security-Auditing,4672,Special Logon,"Special privileges assigned to new logon.
+
+Subject:
+	Account Name:		SYSTEM
+	Account Domain:		CONTOH
+
+Privileges:		SeSecurityPrivilege
+			SeDebugPrivilege"
+Audit Success,11/30/2026 3:09:00 AM,Microsoft-Windows-Security-Auditing,4624,Logon,"An account was successfully logged on.
+
+Subject:
+	Account Name:		-
+
+Logon Information:
+	Logon Type:		5
+
+New Logon:
+	Account Name:		SYSTEM
+	Account Domain:		CONTOH
+
+Network Information:
+	Source Network Address:	-
+	Source Port:		50000"
+Audit Success,11/30/2026 3:09:00 AM,Microsoft-Windows-Security-Auditing,4672,Special Logon,"Special privileges assigned to new logon.
+
+Subject:
+	Account Name:		SYSTEM
+	Account Domain:		CONTOH
+
+Privileges:		SeSecurityPrivilege
+			SeDebugPrivilege"
+Audit Success,11/30/2026 6:09:00 AM,Microsoft-Windows-Security-Auditing,4624,Logon,"An account was successfully logged on.
+
+Subject:
+	Account Name:		-
+
+Logon Information:
+	Logon Type:		5
+
+New Logon:
+	Account Name:		SYSTEM
+	Account Domain:		CONTOH
+
+Network Information:
+	Source Network Address:	-
+	Source Port:		50000"
+Audit Success,11/30/2026 6:09:00 AM,Microsoft-Windows-Security-Auditing,4672,Special Logon,"Special privileges assigned to new logon.
+
+Subject:
+	Account Name:		SYSTEM
+	Account Domain:		CONTOH
+
+Privileges:		SeSecurityPrivilege
+			SeDebugPrivilege"
+Audit Success,11/30/2026 9:09:00 AM,Microsoft-Windows-Security-Auditing,4624,Logon,"An account was successfully logged on.
+
+Subject:
+	Account Name:		-
+
+Logon Information:
+	Logon Type:		5
+
+New Logon:
+	Account Name:		SYSTEM
+	Account Domain:		CONTOH
+
+Network Information:
+	Source Network Address:	-
+	Source Port:		50000"
+Audit Success,11/30/2026 9:09:00 AM,Microsoft-Windows-Security-Auditing,4672,Special Logon,"Special privileges assigned to new logon.
+
+Subject:
+	Account Name:		SYSTEM
+	Account Domain:		CONTOH
+
+Privileges:		SeSecurityPrivilege
+			SeDebugPrivilege"
+Audit Success,11/30/2026 10:40:57 AM,Microsoft-Windows-Security-Auditing,4624,Logon,"An account was successfully logged on.
+
+Subject:
+	Account Name:		-
+
+Logon Information:
+	Logon Type:		10
+
+New Logon:
+	Account Name:		sari
+	Account Domain:		CONTOH
+
+Network Information:
+	Source Network Address:	192.0.2.34
+	Source Port:		50000"
+Audit Success,11/30/2026 10:56:19 AM,Microsoft-Windows-Security-Auditing,4672,Special Logon,"Special privileges assigned to new logon.
+
+Subject:
+	Account Name:		Administrator
+	Account Domain:		CONTOH
+
+Privileges:		SeSecurityPrivilege
+			SeDebugPrivilege"
+Audit Success,11/30/2026 12:09:00 PM,Microsoft-Windows-Security-Auditing,4624,Logon,"An account was successfully logged on.
+
+Subject:
+	Account Name:		-
+
+Logon Information:
+	Logon Type:		5
+
+New Logon:
+	Account Name:		SYSTEM
+	Account Domain:		CONTOH
+
+Network Information:
+	Source Network Address:	-
+	Source Port:		50000"
+Audit Success,11/30/2026 12:09:00 PM,Microsoft-Windows-Security-Auditing,4672,Special Logon,"Special privileges assigned to new logon.
+
+Subject:
+	Account Name:		SYSTEM
+	Account Domain:		CONTOH
+
+Privileges:		SeSecurityPrivilege
+			SeDebugPrivilege"
+Audit Success,11/30/2026 12:30:14 PM,Microsoft-Windows-Security-Auditing,4624,Logon,"An account was successfully logged on.
+
+Subject:
+	Account Name:		-
+
+Logon Information:
+	Logon Type:		10
+
+New Logon:
+	Account Name:		dewi
+	Account Domain:		CONTOH
+
+Network Information:
+	Source Network Address:	192.0.2.58
+	Source Port:		50000"
+Audit Success,11/30/2026 12:37:45 PM,Microsoft-Windows-Security-Auditing,4624,Logon,"An account was successfully logged on.
+
+Subject:
+	Account Name:		-
+
+Logon Information:
+	Logon Type:		10
+
+New Logon:
+	Account Name:		andi
+	Account Domain:		CONTOH
+
+Network Information:
+	Source Network Address:	192.0.2.47
+	Source Port:		50000"
+Audit Success,11/30/2026 3:09:00 PM,Microsoft-Windows-Security-Auditing,4624,Logon,"An account was successfully logged on.
+
+Subject:
+	Account Name:		-
+
+Logon Information:
+	Logon Type:		5
+
+New Logon:
+	Account Name:		SYSTEM
+	Account Domain:		CONTOH
+
+Network Information:
+	Source Network Address:	-
+	Source Port:		50000"
+Audit Success,11/30/2026 3:09:00 PM,Microsoft-Windows-Security-Auditing,4672,Special Logon,"Special privileges assigned to new logon.
+
+Subject:
+	Account Name:		SYSTEM
+	Account Domain:		CONTOH
+
+Privileges:		SeSecurityPrivilege
+			SeDebugPrivilege"
+Audit Success,11/30/2026 4:17:29 PM,Microsoft-Windows-Security-Auditing,4624,Logon,"An account was successfully logged on.
+
+Subject:
+	Account Name:		-
+
+Logon Information:
+	Logon Type:		10
+
+New Logon:
+	Account Name:		budi
+	Account Domain:		CONTOH
+
+Network Information:
+	Source Network Address:	192.0.2.21
+	Source Port:		50000"
+Audit Success,11/30/2026 6:09:00 PM,Microsoft-Windows-Security-Auditing,4624,Logon,"An account was successfully logged on.
+
+Subject:
+	Account Name:		-
+
+Logon Information:
+	Logon Type:		5
+
+New Logon:
+	Account Name:		SYSTEM
+	Account Domain:		CONTOH
+
+Network Information:
+	Source Network Address:	-
+	Source Port:		50000"
+Audit Success,11/30/2026 6:09:00 PM,Microsoft-Windows-Security-Auditing,4672,Special Logon,"Special privileges assigned to new logon.
+
+Subject:
+	Account Name:		SYSTEM
+	Account Domain:		CONTOH
+
+Privileges:		SeSecurityPrivilege
+			SeDebugPrivilege"
+Audit Success,11/30/2026 9:09:00 PM,Microsoft-Windows-Security-Auditing,4624,Logon,"An account was successfully logged on.
+
+Subject:
+	Account Name:		-
+
+Logon Information:
+	Logon Type:		5
+
+New Logon:
+	Account Name:		SYSTEM
+	Account Domain:		CONTOH
+
+Network Information:
+	Source Network Address:	-
+	Source Port:		50000"
+Audit Success,11/30/2026 9:09:00 PM,Microsoft-Windows-Security-Auditing,4672,Special Logon,"Special privileges assigned to new logon.
+
+Subject:
+	Account Name:		SYSTEM
+	Account Domain:		CONTOH
+
+Privileges:		SeSecurityPrivilege
+			SeDebugPrivilege"
+Audit Success,12/1/2026 12:09:00 AM,Microsoft-Windows-Security-Auditing,4624,Logon,"An account was successfully logged on.
+
+Subject:
+	Account Name:		-
+
+Logon Information:
+	Logon Type:		5
+
+New Logon:
+	Account Name:		SYSTEM
+	Account Domain:		CONTOH
+
+Network Information:
+	Source Network Address:	-
+	Source Port:		50000"
+Audit Success,12/1/2026 12:09:00 AM,Microsoft-Windows-Security-Auditing,4672,Special Logon,"Special privileges assigned to new logon.
+
+Subject:
+	Account Name:		SYSTEM
+	Account Domain:		CONTOH
+
+Privileges:		SeSecurityPrivilege
+			SeDebugPrivilege"
+Audit Success,12/1/2026 3:09:00 AM,Microsoft-Windows-Security-Auditing,4624,Logon,"An account was successfully logged on.
+
+Subject:
+	Account Name:		-
+
+Logon Information:
+	Logon Type:		5
+
+New Logon:
+	Account Name:		SYSTEM
+	Account Domain:		CONTOH
+
+Network Information:
+	Source Network Address:	-
+	Source Port:		50000"
+Audit Success,12/1/2026 3:09:00 AM,Microsoft-Windows-Security-Auditing,4672,Special Logon,"Special privileges assigned to new logon.
+
+Subject:
+	Account Name:		SYSTEM
+	Account Domain:		CONTOH
+
+Privileges:		SeSecurityPrivilege
+			SeDebugPrivilege"
+Audit Success,12/1/2026 6:09:00 AM,Microsoft-Windows-Security-Auditing,4624,Logon,"An account was successfully logged on.
+
+Subject:
+	Account Name:		-
+
+Logon Information:
+	Logon Type:		5
+
+New Logon:
+	Account Name:		SYSTEM
+	Account Domain:		CONTOH
+
+Network Information:
+	Source Network Address:	-
+	Source Port:		50000"
+Audit Success,12/1/2026 6:09:00 AM,Microsoft-Windows-Security-Auditing,4672,Special Logon,"Special privileges assigned to new logon.
+
+Subject:
+	Account Name:		SYSTEM
+	Account Domain:		CONTOH
+
+Privileges:		SeSecurityPrivilege
+			SeDebugPrivilege"
+Audit Success,12/1/2026 8:13:28 AM,Microsoft-Windows-Security-Auditing,4624,Logon,"An account was successfully logged on.
+
+Subject:
+	Account Name:		-
+
+Logon Information:
+	Logon Type:		10
+
+New Logon:
+	Account Name:		budi
+	Account Domain:		CONTOH
+
+Network Information:
+	Source Network Address:	192.0.2.21
+	Source Port:		50000"
+Audit Success,12/1/2026 9:09:00 AM,Microsoft-Windows-Security-Auditing,4624,Logon,"An account was successfully logged on.
+
+Subject:
+	Account Name:		-
+
+Logon Information:
+	Logon Type:		5
+
+New Logon:
+	Account Name:		SYSTEM
+	Account Domain:		CONTOH
+
+Network Information:
+	Source Network Address:	-
+	Source Port:		50000"
+Audit Success,12/1/2026 9:09:00 AM,Microsoft-Windows-Security-Auditing,4672,Special Logon,"Special privileges assigned to new logon.
+
+Subject:
+	Account Name:		SYSTEM
+	Account Domain:		CONTOH
+
+Privileges:		SeSecurityPrivilege
+			SeDebugPrivilege"
+Audit Success,12/1/2026 9:40:49 AM,Microsoft-Windows-Security-Auditing,4624,Logon,"An account was successfully logged on.
+
+Subject:
+	Account Name:		-
+
+Logon Information:
+	Logon Type:		10
+
+New Logon:
+	Account Name:		andi
+	Account Domain:		CONTOH
+
+Network Information:
+	Source Network Address:	192.0.2.47
+	Source Port:		50000"
+Audit Success,12/1/2026 10:07:30 AM,Microsoft-Windows-Security-Auditing,4624,Logon,"An account was successfully logged on.
+
+Subject:
+	Account Name:		-
+
+Logon Information:
+	Logon Type:		10
+
+New Logon:
+	Account Name:		sari
+	Account Domain:		CONTOH
+
+Network Information:
+	Source Network Address:	192.0.2.34
+	Source Port:		50000"
+Audit Success,12/1/2026 12:09:00 PM,Microsoft-Windows-Security-Auditing,4624,Logon,"An account was successfully logged on.
+
+Subject:
+	Account Name:		-
+
+Logon Information:
+	Logon Type:		5
+
+New Logon:
+	Account Name:		SYSTEM
+	Account Domain:		CONTOH
+
+Network Information:
+	Source Network Address:	-
+	Source Port:		50000"
+Audit Success,12/1/2026 12:09:00 PM,Microsoft-Windows-Security-Auditing,4672,Special Logon,"Special privileges assigned to new logon.
+
+Subject:
+	Account Name:		SYSTEM
+	Account Domain:		CONTOH
+
+Privileges:		SeSecurityPrivilege
+			SeDebugPrivilege"
+Audit Success,12/1/2026 2:59:48 PM,Microsoft-Windows-Security-Auditing,4624,Logon,"An account was successfully logged on.
+
+Subject:
+	Account Name:		-
+
+Logon Information:
+	Logon Type:		10
+
+New Logon:
+	Account Name:		dewi
+	Account Domain:		CONTOH
+
+Network Information:
+	Source Network Address:	192.0.2.58
+	Source Port:		50000"
+Audit Success,12/1/2026 3:09:00 PM,Microsoft-Windows-Security-Auditing,4624,Logon,"An account was successfully logged on.
+
+Subject:
+	Account Name:		-
+
+Logon Information:
+	Logon Type:		5
+
+New Logon:
+	Account Name:		SYSTEM
+	Account Domain:		CONTOH
+
+Network Information:
+	Source Network Address:	-
+	Source Port:		50000"
+Audit Success,12/1/2026 3:09:00 PM,Microsoft-Windows-Security-Auditing,4672,Special Logon,"Special privileges assigned to new logon.
+
+Subject:
+	Account Name:		SYSTEM
+	Account Domain:		CONTOH
+
+Privileges:		SeSecurityPrivilege
+			SeDebugPrivilege"
+Audit Success,12/1/2026 3:14:21 PM,Microsoft-Windows-Security-Auditing,4672,Special Logon,"Special privileges assigned to new logon.
+
+Subject:
+	Account Name:		Administrator
+	Account Domain:		CONTOH
+
+Privileges:		SeSecurityPrivilege
+			SeDebugPrivilege"
+Audit Success,12/1/2026 6:09:00 PM,Microsoft-Windows-Security-Auditing,4624,Logon,"An account was successfully logged on.
+
+Subject:
+	Account Name:		-
+
+Logon Information:
+	Logon Type:		5
+
+New Logon:
+	Account Name:		SYSTEM
+	Account Domain:		CONTOH
+
+Network Information:
+	Source Network Address:	-
+	Source Port:		50000"
+Audit Success,12/1/2026 6:09:00 PM,Microsoft-Windows-Security-Auditing,4672,Special Logon,"Special privileges assigned to new logon.
+
+Subject:
+	Account Name:		SYSTEM
+	Account Domain:		CONTOH
+
+Privileges:		SeSecurityPrivilege
+			SeDebugPrivilege"
+Audit Success,12/1/2026 9:09:00 PM,Microsoft-Windows-Security-Auditing,4624,Logon,"An account was successfully logged on.
+
+Subject:
+	Account Name:		-
+
+Logon Information:
+	Logon Type:		5
+
+New Logon:
+	Account Name:		SYSTEM
+	Account Domain:		CONTOH
+
+Network Information:
+	Source Network Address:	-
+	Source Port:		50000"
+Audit Success,12/1/2026 9:09:00 PM,Microsoft-Windows-Security-Auditing,4672,Special Logon,"Special privileges assigned to new logon.
+
+Subject:
+	Account Name:		SYSTEM
+	Account Domain:		CONTOH
+
+Privileges:		SeSecurityPrivilege
+			SeDebugPrivilege"
+Audit Success,12/2/2026 12:09:00 AM,Microsoft-Windows-Security-Auditing,4624,Logon,"An account was successfully logged on.
+
+Subject:
+	Account Name:		-
+
+Logon Information:
+	Logon Type:		5
+
+New Logon:
+	Account Name:		SYSTEM
+	Account Domain:		CONTOH
+
+Network Information:
+	Source Network Address:	-
+	Source Port:		50000"
+Audit Success,12/2/2026 12:09:00 AM,Microsoft-Windows-Security-Auditing,4672,Special Logon,"Special privileges assigned to new logon.
+
+Subject:
+	Account Name:		SYSTEM
+	Account Domain:		CONTOH
+
+Privileges:		SeSecurityPrivilege
+			SeDebugPrivilege"
+Audit Success,12/2/2026 3:09:00 AM,Microsoft-Windows-Security-Auditing,4624,Logon,"An account was successfully logged on.
+
+Subject:
+	Account Name:		-
+
+Logon Information:
+	Logon Type:		5
+
+New Logon:
+	Account Name:		SYSTEM
+	Account Domain:		CONTOH
+
+Network Information:
+	Source Network Address:	-
+	Source Port:		50000"
+Audit Success,12/2/2026 3:09:00 AM,Microsoft-Windows-Security-Auditing,4672,Special Logon,"Special privileges assigned to new logon.
+
+Subject:
+	Account Name:		SYSTEM
+	Account Domain:		CONTOH
+
+Privileges:		SeSecurityPrivilege
+			SeDebugPrivilege"
+Audit Success,12/2/2026 6:09:00 AM,Microsoft-Windows-Security-Auditing,4624,Logon,"An account was successfully logged on.
+
+Subject:
+	Account Name:		-
+
+Logon Information:
+	Logon Type:		5
+
+New Logon:
+	Account Name:		SYSTEM
+	Account Domain:		CONTOH
+
+Network Information:
+	Source Network Address:	-
+	Source Port:		50000"
+Audit Success,12/2/2026 6:09:00 AM,Microsoft-Windows-Security-Auditing,4672,Special Logon,"Special privileges assigned to new logon.
+
+Subject:
+	Account Name:		SYSTEM
+	Account Domain:		CONTOH
+
+Privileges:		SeSecurityPrivilege
+			SeDebugPrivilege"
+Audit Success,12/2/2026 9:09:00 AM,Microsoft-Windows-Security-Auditing,4624,Logon,"An account was successfully logged on.
+
+Subject:
+	Account Name:		-
+
+Logon Information:
+	Logon Type:		5
+
+New Logon:
+	Account Name:		SYSTEM
+	Account Domain:		CONTOH
+
+Network Information:
+	Source Network Address:	-
+	Source Port:		50000"
+Audit Success,12/2/2026 9:09:00 AM,Microsoft-Windows-Security-Auditing,4672,Special Logon,"Special privileges assigned to new logon.
+
+Subject:
+	Account Name:		SYSTEM
+	Account Domain:		CONTOH
+
+Privileges:		SeSecurityPrivilege
+			SeDebugPrivilege"
+Audit Success,12/2/2026 9:27:45 AM,Microsoft-Windows-Security-Auditing,4624,Logon,"An account was successfully logged on.
+
+Subject:
+	Account Name:		-
+
+Logon Information:
+	Logon Type:		10
+
+New Logon:
+	Account Name:		budi
+	Account Domain:		CONTOH
+
+Network Information:
+	Source Network Address:	192.0.2.21
+	Source Port:		50000"
+Audit Success,12/2/2026 11:01:07 AM,Microsoft-Windows-Security-Auditing,4672,Special Logon,"Special privileges assigned to new logon.
+
+Subject:
+	Account Name:		Administrator
+	Account Domain:		CONTOH
+
+Privileges:		SeSecurityPrivilege
+			SeDebugPrivilege"
+Audit Success,12/2/2026 11:26:14 AM,Microsoft-Windows-Security-Auditing,4624,Logon,"An account was successfully logged on.
+
+Subject:
+	Account Name:		-
+
+Logon Information:
+	Logon Type:		10
+
+New Logon:
+	Account Name:		andi
+	Account Domain:		CONTOH
+
+Network Information:
+	Source Network Address:	192.0.2.47
+	Source Port:		50000"
+Audit Success,12/2/2026 12:09:00 PM,Microsoft-Windows-Security-Auditing,4624,Logon,"An account was successfully logged on.
+
+Subject:
+	Account Name:		-
+
+Logon Information:
+	Logon Type:		5
+
+New Logon:
+	Account Name:		SYSTEM
+	Account Domain:		CONTOH
+
+Network Information:
+	Source Network Address:	-
+	Source Port:		50000"
+Audit Success,12/2/2026 12:09:00 PM,Microsoft-Windows-Security-Auditing,4672,Special Logon,"Special privileges assigned to new logon.
+
+Subject:
+	Account Name:		SYSTEM
+	Account Domain:		CONTOH
+
+Privileges:		SeSecurityPrivilege
+			SeDebugPrivilege"
+Audit Success,12/2/2026 3:09:00 PM,Microsoft-Windows-Security-Auditing,4624,Logon,"An account was successfully logged on.
+
+Subject:
+	Account Name:		-
+
+Logon Information:
+	Logon Type:		5
+
+New Logon:
+	Account Name:		SYSTEM
+	Account Domain:		CONTOH
+
+Network Information:
+	Source Network Address:	-
+	Source Port:		50000"
+Audit Success,12/2/2026 3:09:00 PM,Microsoft-Windows-Security-Auditing,4672,Special Logon,"Special privileges assigned to new logon.
+
+Subject:
+	Account Name:		SYSTEM
+	Account Domain:		CONTOH
+
+Privileges:		SeSecurityPrivilege
+			SeDebugPrivilege"
+Audit Success,12/2/2026 3:41:58 PM,Microsoft-Windows-Security-Auditing,4624,Logon,"An account was successfully logged on.
+
+Subject:
+	Account Name:		-
+
+Logon Information:
+	Logon Type:		10
+
+New Logon:
+	Account Name:		dewi
+	Account Domain:		CONTOH
+
+Network Information:
+	Source Network Address:	192.0.2.58
+	Source Port:		50000"
+Audit Success,12/2/2026 5:26:22 PM,Microsoft-Windows-Security-Auditing,4624,Logon,"An account was successfully logged on.
+
+Subject:
+	Account Name:		-
+
+Logon Information:
+	Logon Type:		10
+
+New Logon:
+	Account Name:		sari
+	Account Domain:		CONTOH
+
+Network Information:
+	Source Network Address:	192.0.2.34
+	Source Port:		50000"
+Audit Success,12/2/2026 6:09:00 PM,Microsoft-Windows-Security-Auditing,4624,Logon,"An account was successfully logged on.
+
+Subject:
+	Account Name:		-
+
+Logon Information:
+	Logon Type:		5
+
+New Logon:
+	Account Name:		SYSTEM
+	Account Domain:		CONTOH
+
+Network Information:
+	Source Network Address:	-
+	Source Port:		50000"
+Audit Success,12/2/2026 6:09:00 PM,Microsoft-Windows-Security-Auditing,4672,Special Logon,"Special privileges assigned to new logon.
+
+Subject:
+	Account Name:		SYSTEM
+	Account Domain:		CONTOH
+
+Privileges:		SeSecurityPrivilege
+			SeDebugPrivilege"
+Audit Success,12/2/2026 9:09:00 PM,Microsoft-Windows-Security-Auditing,4624,Logon,"An account was successfully logged on.
+
+Subject:
+	Account Name:		-
+
+Logon Information:
+	Logon Type:		5
+
+New Logon:
+	Account Name:		SYSTEM
+	Account Domain:		CONTOH
+
+Network Information:
+	Source Network Address:	-
+	Source Port:		50000"
+Audit Success,12/2/2026 9:09:00 PM,Microsoft-Windows-Security-Auditing,4672,Special Logon,"Special privileges assigned to new logon.
+
+Subject:
+	Account Name:		SYSTEM
+	Account Domain:		CONTOH
+
+Privileges:		SeSecurityPrivilege
+			SeDebugPrivilege"
+Audit Success,12/3/2026 12:09:00 AM,Microsoft-Windows-Security-Auditing,4624,Logon,"An account was successfully logged on.
+
+Subject:
+	Account Name:		-
+
+Logon Information:
+	Logon Type:		5
+
+New Logon:
+	Account Name:		SYSTEM
+	Account Domain:		CONTOH
+
+Network Information:
+	Source Network Address:	-
+	Source Port:		50000"
+Audit Success,12/3/2026 12:09:00 AM,Microsoft-Windows-Security-Auditing,4672,Special Logon,"Special privileges assigned to new logon.
+
+Subject:
+	Account Name:		SYSTEM
+	Account Domain:		CONTOH
+
+Privileges:		SeSecurityPrivilege
+			SeDebugPrivilege"
+Audit Success,12/3/2026 3:09:00 AM,Microsoft-Windows-Security-Auditing,4624,Logon,"An account was successfully logged on.
+
+Subject:
+	Account Name:		-
+
+Logon Information:
+	Logon Type:		5
+
+New Logon:
+	Account Name:		SYSTEM
+	Account Domain:		CONTOH
+
+Network Information:
+	Source Network Address:	-
+	Source Port:		50000"
+Audit Success,12/3/2026 3:09:00 AM,Microsoft-Windows-Security-Auditing,4672,Special Logon,"Special privileges assigned to new logon.
+
+Subject:
+	Account Name:		SYSTEM
+	Account Domain:		CONTOH
+
+Privileges:		SeSecurityPrivilege
+			SeDebugPrivilege"
+Audit Success,12/3/2026 6:09:00 AM,Microsoft-Windows-Security-Auditing,4624,Logon,"An account was successfully logged on.
+
+Subject:
+	Account Name:		-
+
+Logon Information:
+	Logon Type:		5
+
+New Logon:
+	Account Name:		SYSTEM
+	Account Domain:		CONTOH
+
+Network Information:
+	Source Network Address:	-
+	Source Port:		50000"
+Audit Success,12/3/2026 6:09:00 AM,Microsoft-Windows-Security-Auditing,4672,Special Logon,"Special privileges assigned to new logon.
+
+Subject:
+	Account Name:		SYSTEM
+	Account Domain:		CONTOH
+
+Privileges:		SeSecurityPrivilege
+			SeDebugPrivilege"
+Audit Success,12/3/2026 9:09:00 AM,Microsoft-Windows-Security-Auditing,4624,Logon,"An account was successfully logged on.
+
+Subject:
+	Account Name:		-
+
+Logon Information:
+	Logon Type:		5
+
+New Logon:
+	Account Name:		SYSTEM
+	Account Domain:		CONTOH
+
+Network Information:
+	Source Network Address:	-
+	Source Port:		50000"
+Audit Success,12/3/2026 9:09:00 AM,Microsoft-Windows-Security-Auditing,4672,Special Logon,"Special privileges assigned to new logon.
+
+Subject:
+	Account Name:		SYSTEM
+	Account Domain:		CONTOH
+
+Privileges:		SeSecurityPrivilege
+			SeDebugPrivilege"
+Audit Success,12/3/2026 12:09:00 PM,Microsoft-Windows-Security-Auditing,4624,Logon,"An account was successfully logged on.
+
+Subject:
+	Account Name:		-
+
+Logon Information:
+	Logon Type:		5
+
+New Logon:
+	Account Name:		SYSTEM
+	Account Domain:		CONTOH
+
+Network Information:
+	Source Network Address:	-
+	Source Port:		50000"
+Audit Success,12/3/2026 12:09:00 PM,Microsoft-Windows-Security-Auditing,4672,Special Logon,"Special privileges assigned to new logon.
+
+Subject:
+	Account Name:		SYSTEM
+	Account Domain:		CONTOH
+
+Privileges:		SeSecurityPrivilege
+			SeDebugPrivilege"
+Audit Success,12/3/2026 12:36:12 PM,Microsoft-Windows-Security-Auditing,4624,Logon,"An account was successfully logged on.
+
+Subject:
+	Account Name:		-
+
+Logon Information:
+	Logon Type:		10
+
+New Logon:
+	Account Name:		sari
+	Account Domain:		CONTOH
+
+Network Information:
+	Source Network Address:	192.0.2.34
+	Source Port:		50000"
+Audit Success,12/3/2026 1:30:06 PM,Microsoft-Windows-Security-Auditing,4624,Logon,"An account was successfully logged on.
+
+Subject:
+	Account Name:		-
+
+Logon Information:
+	Logon Type:		10
+
+New Logon:
+	Account Name:		andi
+	Account Domain:		CONTOH
+
+Network Information:
+	Source Network Address:	192.0.2.47
+	Source Port:		50000"
+Audit Success,12/3/2026 3:09:00 PM,Microsoft-Windows-Security-Auditing,4624,Logon,"An account was successfully logged on.
+
+Subject:
+	Account Name:		-
+
+Logon Information:
+	Logon Type:		5
+
+New Logon:
+	Account Name:		SYSTEM
+	Account Domain:		CONTOH
+
+Network Information:
+	Source Network Address:	-
+	Source Port:		50000"
+Audit Success,12/3/2026 3:09:00 PM,Microsoft-Windows-Security-Auditing,4672,Special Logon,"Special privileges assigned to new logon.
+
+Subject:
+	Account Name:		SYSTEM
+	Account Domain:		CONTOH
+
+Privileges:		SeSecurityPrivilege
+			SeDebugPrivilege"
+Audit Success,12/3/2026 3:46:15 PM,Microsoft-Windows-Security-Auditing,4624,Logon,"An account was successfully logged on.
+
+Subject:
+	Account Name:		-
+
+Logon Information:
+	Logon Type:		10
+
+New Logon:
+	Account Name:		budi
+	Account Domain:		CONTOH
+
+Network Information:
+	Source Network Address:	192.0.2.21
+	Source Port:		50000"
+Audit Success,12/3/2026 5:06:50 PM,Microsoft-Windows-Security-Auditing,4624,Logon,"An account was successfully logged on.
+
+Subject:
+	Account Name:		-
+
+Logon Information:
+	Logon Type:		10
+
+New Logon:
+	Account Name:		dewi
+	Account Domain:		CONTOH
+
+Network Information:
+	Source Network Address:	192.0.2.58
+	Source Port:		50000"
+Audit Success,12/3/2026 5:42:23 PM,Microsoft-Windows-Security-Auditing,4672,Special Logon,"Special privileges assigned to new logon.
+
+Subject:
+	Account Name:		Administrator
+	Account Domain:		CONTOH
+
+Privileges:		SeSecurityPrivilege
+			SeDebugPrivilege"
+Audit Success,12/3/2026 6:09:00 PM,Microsoft-Windows-Security-Auditing,4624,Logon,"An account was successfully logged on.
+
+Subject:
+	Account Name:		-
+
+Logon Information:
+	Logon Type:		5
+
+New Logon:
+	Account Name:		SYSTEM
+	Account Domain:		CONTOH
+
+Network Information:
+	Source Network Address:	-
+	Source Port:		50000"
+Audit Success,12/3/2026 6:09:00 PM,Microsoft-Windows-Security-Auditing,4672,Special Logon,"Special privileges assigned to new logon.
+
+Subject:
+	Account Name:		SYSTEM
+	Account Domain:		CONTOH
+
+Privileges:		SeSecurityPrivilege
+			SeDebugPrivilege"
+Audit Success,12/3/2026 9:09:00 PM,Microsoft-Windows-Security-Auditing,4624,Logon,"An account was successfully logged on.
+
+Subject:
+	Account Name:		-
+
+Logon Information:
+	Logon Type:		5
+
+New Logon:
+	Account Name:		SYSTEM
+	Account Domain:		CONTOH
+
+Network Information:
+	Source Network Address:	-
+	Source Port:		50000"
+Audit Success,12/3/2026 9:09:00 PM,Microsoft-Windows-Security-Auditing,4672,Special Logon,"Special privileges assigned to new logon.
+
+Subject:
+	Account Name:		SYSTEM
+	Account Domain:		CONTOH
+
+Privileges:		SeSecurityPrivilege
+			SeDebugPrivilege"
+Audit Success,12/4/2026 12:09:00 AM,Microsoft-Windows-Security-Auditing,4624,Logon,"An account was successfully logged on.
+
+Subject:
+	Account Name:		-
+
+Logon Information:
+	Logon Type:		5
+
+New Logon:
+	Account Name:		SYSTEM
+	Account Domain:		CONTOH
+
+Network Information:
+	Source Network Address:	-
+	Source Port:		50000"
+Audit Success,12/4/2026 12:09:00 AM,Microsoft-Windows-Security-Auditing,4672,Special Logon,"Special privileges assigned to new logon.
+
+Subject:
+	Account Name:		SYSTEM
+	Account Domain:		CONTOH
+
+Privileges:		SeSecurityPrivilege
+			SeDebugPrivilege"
+Audit Success,12/4/2026 3:09:00 AM,Microsoft-Windows-Security-Auditing,4624,Logon,"An account was successfully logged on.
+
+Subject:
+	Account Name:		-
+
+Logon Information:
+	Logon Type:		5
+
+New Logon:
+	Account Name:		SYSTEM
+	Account Domain:		CONTOH
+
+Network Information:
+	Source Network Address:	-
+	Source Port:		50000"
+Audit Success,12/4/2026 3:09:00 AM,Microsoft-Windows-Security-Auditing,4672,Special Logon,"Special privileges assigned to new logon.
+
+Subject:
+	Account Name:		SYSTEM
+	Account Domain:		CONTOH
+
+Privileges:		SeSecurityPrivilege
+			SeDebugPrivilege"
+Audit Success,12/4/2026 6:09:00 AM,Microsoft-Windows-Security-Auditing,4624,Logon,"An account was successfully logged on.
+
+Subject:
+	Account Name:		-
+
+Logon Information:
+	Logon Type:		5
+
+New Logon:
+	Account Name:		SYSTEM
+	Account Domain:		CONTOH
+
+Network Information:
+	Source Network Address:	-
+	Source Port:		50000"
+Audit Success,12/4/2026 6:09:00 AM,Microsoft-Windows-Security-Auditing,4672,Special Logon,"Special privileges assigned to new logon.
+
+Subject:
+	Account Name:		SYSTEM
+	Account Domain:		CONTOH
+
+Privileges:		SeSecurityPrivilege
+			SeDebugPrivilege"
+Audit Success,12/4/2026 9:09:00 AM,Microsoft-Windows-Security-Auditing,4624,Logon,"An account was successfully logged on.
+
+Subject:
+	Account Name:		-
+
+Logon Information:
+	Logon Type:		5
+
+New Logon:
+	Account Name:		SYSTEM
+	Account Domain:		CONTOH
+
+Network Information:
+	Source Network Address:	-
+	Source Port:		50000"
+Audit Success,12/4/2026 9:09:00 AM,Microsoft-Windows-Security-Auditing,4672,Special Logon,"Special privileges assigned to new logon.
+
+Subject:
+	Account Name:		SYSTEM
+	Account Domain:		CONTOH
+
+Privileges:		SeSecurityPrivilege
+			SeDebugPrivilege"
+Audit Success,12/4/2026 9:37:04 AM,Microsoft-Windows-Security-Auditing,4624,Logon,"An account was successfully logged on.
+
+Subject:
+	Account Name:		-
+
+Logon Information:
+	Logon Type:		10
+
+New Logon:
+	Account Name:		dewi
+	Account Domain:		CONTOH
+
+Network Information:
+	Source Network Address:	192.0.2.58
+	Source Port:		50000"
+Audit Success,12/4/2026 9:59:21 AM,Microsoft-Windows-Security-Auditing,4672,Special Logon,"Special privileges assigned to new logon.
+
+Subject:
+	Account Name:		Administrator
+	Account Domain:		CONTOH
+
+Privileges:		SeSecurityPrivilege
+			SeDebugPrivilege"
+Audit Success,12/4/2026 12:09:00 PM,Microsoft-Windows-Security-Auditing,4624,Logon,"An account was successfully logged on.
+
+Subject:
+	Account Name:		-
+
+Logon Information:
+	Logon Type:		5
+
+New Logon:
+	Account Name:		SYSTEM
+	Account Domain:		CONTOH
+
+Network Information:
+	Source Network Address:	-
+	Source Port:		50000"
+Audit Success,12/4/2026 12:09:00 PM,Microsoft-Windows-Security-Auditing,4672,Special Logon,"Special privileges assigned to new logon.
+
+Subject:
+	Account Name:		SYSTEM
+	Account Domain:		CONTOH
+
+Privileges:		SeSecurityPrivilege
+			SeDebugPrivilege"
+Audit Success,12/4/2026 1:36:23 PM,Microsoft-Windows-Security-Auditing,4624,Logon,"An account was successfully logged on.
+
+Subject:
+	Account Name:		-
+
+Logon Information:
+	Logon Type:		10
+
+New Logon:
+	Account Name:		sari
+	Account Domain:		CONTOH
+
+Network Information:
+	Source Network Address:	192.0.2.34
+	Source Port:		50000"
+Audit Success,12/4/2026 2:58:06 PM,Microsoft-Windows-Security-Auditing,4624,Logon,"An account was successfully logged on.
+
+Subject:
+	Account Name:		-
+
+Logon Information:
+	Logon Type:		10
+
+New Logon:
+	Account Name:		budi
+	Account Domain:		CONTOH
+
+Network Information:
+	Source Network Address:	192.0.2.21
+	Source Port:		50000"
+Audit Success,12/4/2026 3:09:00 PM,Microsoft-Windows-Security-Auditing,4624,Logon,"An account was successfully logged on.
+
+Subject:
+	Account Name:		-
+
+Logon Information:
+	Logon Type:		5
+
+New Logon:
+	Account Name:		SYSTEM
+	Account Domain:		CONTOH
+
+Network Information:
+	Source Network Address:	-
+	Source Port:		50000"
+Audit Success,12/4/2026 3:09:00 PM,Microsoft-Windows-Security-Auditing,4672,Special Logon,"Special privileges assigned to new logon.
+
+Subject:
+	Account Name:		SYSTEM
+	Account Domain:		CONTOH
+
+Privileges:		SeSecurityPrivilege
+			SeDebugPrivilege"
+Audit Success,12/4/2026 3:29:35 PM,Microsoft-Windows-Security-Auditing,4624,Logon,"An account was successfully logged on.
+
+Subject:
+	Account Name:		-
+
+Logon Information:
+	Logon Type:		10
+
+New Logon:
+	Account Name:		andi
+	Account Domain:		CONTOH
+
+Network Information:
+	Source Network Address:	192.0.2.47
+	Source Port:		50000"
+Audit Success,12/4/2026 6:09:00 PM,Microsoft-Windows-Security-Auditing,4624,Logon,"An account was successfully logged on.
+
+Subject:
+	Account Name:		-
+
+Logon Information:
+	Logon Type:		5
+
+New Logon:
+	Account Name:		SYSTEM
+	Account Domain:		CONTOH
+
+Network Information:
+	Source Network Address:	-
+	Source Port:		50000"
+Audit Success,12/4/2026 6:09:00 PM,Microsoft-Windows-Security-Auditing,4672,Special Logon,"Special privileges assigned to new logon.
+
+Subject:
+	Account Name:		SYSTEM
+	Account Domain:		CONTOH
+
+Privileges:		SeSecurityPrivilege
+			SeDebugPrivilege"
+Audit Success,12/4/2026 9:09:00 PM,Microsoft-Windows-Security-Auditing,4624,Logon,"An account was successfully logged on.
+
+Subject:
+	Account Name:		-
+
+Logon Information:
+	Logon Type:		5
+
+New Logon:
+	Account Name:		SYSTEM
+	Account Domain:		CONTOH
+
+Network Information:
+	Source Network Address:	-
+	Source Port:		50000"
+Audit Success,12/4/2026 9:09:00 PM,Microsoft-Windows-Security-Auditing,4672,Special Logon,"Special privileges assigned to new logon.
+
+Subject:
+	Account Name:		SYSTEM
+	Account Domain:		CONTOH
+
+Privileges:		SeSecurityPrivilege
+			SeDebugPrivilege"

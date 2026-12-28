@@ -1,0 +1,18 @@
+id: LL-008
+title: Pemindaian Web
+severity: medium
+description: Banyak respons 404/403 dari satu IP dalam waktu singkat.
+mitre: [T1595]
+type: threshold
+filter:
+  source_type: nginx
+  http_status: [403, 404]
+group_by: src_ip
+window: 1m
+threshold: 30
+false_positives:
+  - Crawler mesin pencari pada situs dengan banyak tautan mati
+  - Aset statis hilang setelah deploy
+response:
+  - Terapkan rate limiting di Nginx
+  - Blokir IP bila bukan crawler yang dikenal

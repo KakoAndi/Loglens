@@ -1,0 +1,29 @@
+id: LL-005
+title: Login di Luar Jam Kerja
+severity: low
+description: Login berhasil di luar jam kerja yang dikonfigurasi.
+mitre: [T1078]
+type: match
+filter:
+  event_type: auth_success
+  # Logon Windows non-interaktif (network 3, batch 4, service 5, dst.) diabaikan.
+  # Event SSH tidak punya logon_type sehingga tetap diperiksa.
+  logon_type:
+    not_in: [0, 3, 4, 5, 8, 9]
+  # Akun sistem bawaan Windows login terus-menerus.
+  # Akun berakhiran "$" SENGAJA tidak dikecualikan: akun komputer sudah tersaring
+  # lewat logon_type, sedangkan penyerang suka membuat akun tersembunyi "nama$".
+  username:
+    not_regex: '^(SYSTEM|LOCAL SERVICE|NETWORK SERVICE|ANONYMOUS LOGON|DWM-\d+|UMFD-\d+)$'
+group_by: username
+window: 1h
+outside_hours:
+  start: "07:00"
+  end: "19:00"
+  days: [mon, tue, wed, thu, fri]
+  # timezone: Asia/Jakarta   # kosongkan agar mengikuti opsi --tz
+false_positives:
+  - Lembur, shift malam, atau maintenance terjadwal
+  - Tim di zona waktu lain
+response:
+  - Konfirmasi ke pemilik akun apakah login tersebut memang dilakukan

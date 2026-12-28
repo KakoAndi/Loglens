@@ -1,0 +1,20 @@
+id: LL-007
+title: Logon Remote Tidak Biasa
+severity: medium
+description: Logon RDP (Event 4624, LogonType 10) dari IP yang belum pernah terlihat.
+mitre: [T1021.001]
+type: first_seen
+filter:
+  source_type: winevent
+  event_type: auth_success
+  logon_type: 10
+group_by: src_ip
+window: 1h
+learning_period: 24h
+# known: ["192.0.2.10"]   # IP admin yang sudah dipercaya
+false_positives:
+  - Admin bekerja dari jaringan baru (rumah, hotel, VPN baru)
+  - Periode belajar terlalu pendek untuk mewakili kebiasaan normal
+response:
+  - Verifikasi ke pemilik akun
+  - Batasi RDP hanya dari jaringan tepercaya

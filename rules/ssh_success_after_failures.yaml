@@ -1,0 +1,23 @@
+id: LL-002
+title: Login Berhasil Setelah Brute Force
+severity: critical
+description: Satu IP gagal login berkali-kali lalu berhasil. Kemungkinan akun sudah dibobol.
+mitre: [T1110, T1078]
+type: sequence
+group_by: src_ip
+window: 10m
+# `first` harus terjadi minimal `threshold` kali sebelum `then`.
+first:
+  filter:
+    event_type: auth_failure
+  threshold: 5
+then:
+  filter:
+    event_type: auth_success
+false_positives:
+  - Pengguna sah yang salah ketik password beberapa kali sebelum berhasil
+  - IP NAT bersama, di mana kegagalan dan keberhasilan berasal dari orang berbeda
+response:
+  - Reset kredensial akun yang berhasil masuk
+  - Periksa aktivitas setelah login (proses, cron, kunci SSH baru, user baru)
+  - Blokir IP sumber dan putus sesi yang masih aktif

@@ -1,0 +1,17 @@
+id: LL-004
+title: Enumerasi User
+severity: medium
+description: Banyak percobaan login dengan username yang tidak ada di server.
+mitre: [T1087]
+type: threshold
+filter:
+  source_type: ssh
+  event_type: invalid_user
+group_by: src_ip
+window: 5m
+threshold: 5
+false_positives:
+  - Konfigurasi klien lama yang memakai username yang sudah dihapus
+response:
+  - Blokir IP sumber
+  - Batasi SSH dengan AllowUsers atau AllowGroups

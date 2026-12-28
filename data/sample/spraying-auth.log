@@ -1,0 +1,275 @@
+Nov 30 00:17:00 web01 CRON[2020]: pam_unix(cron:session): session opened for user root
+Nov 30 02:17:00 web01 CRON[9220]: pam_unix(cron:session): session opened for user root
+Nov 30 04:17:00 web01 CRON[16420]: pam_unix(cron:session): session opened for user root
+Nov 30 06:17:00 web01 CRON[23620]: pam_unix(cron:session): session opened for user root
+Nov 30 08:07:05 web01 sshd[30225]: Accepted publickey for andi from 192.0.2.47 port 45231 ssh2: ED25519 SHA256:contohsidikjari
+Nov 30 08:07:06 web01 sshd[30226]: pam_unix(sshd:session): session opened for user andi(uid=1001)
+Nov 30 08:17:00 web01 CRON[30820]: pam_unix(cron:session): session opened for user root
+Nov 30 08:27:19 web01 sshd[1439]: Accepted password for budi from 192.0.2.21 port 49012 ssh2
+Nov 30 08:27:20 web01 sshd[1440]: pam_unix(sshd:session): session opened for user budi(uid=1001)
+Nov 30 09:17:59 web01 sudo[4479]: budi : TTY=pts/0 ; USER=root ; COMMAND=/usr/bin/apt update
+Nov 30 09:26:04 web01 sshd[4964]: Accepted publickey for dewi from 192.0.2.58 port 58089 ssh2: ED25519 SHA256:contohsidikjari
+Nov 30 09:26:05 web01 sshd[4965]: pam_unix(sshd:session): session opened for user dewi(uid=1001)
+Nov 30 09:27:09 web01 sshd[5029]: Accepted publickey for dewi from 192.0.2.58 port 47628 ssh2: ED25519 SHA256:contohsidikjari
+Nov 30 09:27:10 web01 sshd[5030]: pam_unix(sshd:session): session opened for user dewi(uid=1001)
+Nov 30 09:42:20 web01 sshd[5940]: Accepted password for sari from 192.0.2.34 port 47164 ssh2
+Nov 30 09:42:21 web01 sshd[5941]: pam_unix(sshd:session): session opened for user sari(uid=1001)
+Nov 30 09:51:38 web01 sshd[6498]: Accepted publickey for andi from 192.0.2.47 port 43039 ssh2: ED25519 SHA256:contohsidikjari
+Nov 30 09:51:39 web01 sshd[6499]: pam_unix(sshd:session): session opened for user andi(uid=1001)
+Nov 30 09:51:57 web01 sshd[6517]: Failed password for budi from 192.0.2.21 port 57870 ssh2
+Nov 30 09:52:03 web01 sshd[6523]: Failed password for budi from 192.0.2.21 port 57870 ssh2
+Nov 30 09:52:17 web01 sshd[6537]: Accepted password for budi from 192.0.2.21 port 57870 ssh2
+Nov 30 09:52:18 web01 sshd[6538]: pam_unix(sshd:session): session opened for user budi(uid=1001)
+Nov 30 10:17:00 web01 CRON[8020]: pam_unix(cron:session): session opened for user root
+Nov 30 10:57:39 web01 sudo[10459]: budi : TTY=pts/0 ; USER=root ; COMMAND=/usr/bin/apt update
+Nov 30 11:30:01 web01 sshd[12401]: Failed password for dewi from 192.0.2.58 port 42279 ssh2
+Nov 30 11:30:21 web01 sshd[12421]: Accepted publickey for dewi from 192.0.2.58 port 42279 ssh2: ED25519 SHA256:contohsidikjari
+Nov 30 11:30:22 web01 sshd[12422]: pam_unix(sshd:session): session opened for user dewi(uid=1001)
+Nov 30 11:37:11 web01 sshd[12831]: Accepted publickey for sari from 192.0.2.34 port 57856 ssh2: ED25519 SHA256:contohsidikjari
+Nov 30 11:37:12 web01 sshd[12832]: pam_unix(sshd:session): session opened for user sari(uid=1001)
+Nov 30 11:48:50 web01 sudo[13530]: budi : TTY=pts/0 ; USER=root ; COMMAND=/usr/bin/apt update
+Nov 30 12:17:00 web01 CRON[15220]: pam_unix(cron:session): session opened for user root
+Nov 30 12:51:36 web01 sudo[17296]: budi : TTY=pts/0 ; USER=root ; COMMAND=/usr/bin/apt update
+Nov 30 13:03:30 web01 sshd[18010]: Accepted publickey for andi from 192.0.2.47 port 45094 ssh2: ED25519 SHA256:contohsidikjari
+Nov 30 13:03:31 web01 sshd[18011]: pam_unix(sshd:session): session opened for user andi(uid=1001)
+Nov 30 13:03:37 web01 sshd[18017]: Accepted publickey for dewi from 192.0.2.58 port 54857 ssh2: ED25519 SHA256:contohsidikjari
+Nov 30 13:03:38 web01 sshd[18018]: pam_unix(sshd:session): session opened for user dewi(uid=1001)
+Nov 30 14:15:41 web01 sshd[22341]: Accepted password for andi from 192.0.2.47 port 59782 ssh2
+Nov 30 14:15:42 web01 sshd[22342]: pam_unix(sshd:session): session opened for user andi(uid=1001)
+Nov 30 14:17:00 web01 CRON[22420]: pam_unix(cron:session): session opened for user root
+Nov 30 14:28:03 web01 sudo[23083]: budi : TTY=pts/0 ; USER=root ; COMMAND=/usr/bin/apt update
+Nov 30 14:44:20 web01 sudo[24060]: budi : TTY=pts/0 ; USER=root ; COMMAND=/usr/bin/apt update
+Nov 30 16:17:00 web01 CRON[29620]: pam_unix(cron:session): session opened for user root
+Nov 30 17:45:42 web01 sshd[4942]: Accepted publickey for dewi from 192.0.2.58 port 44090 ssh2: ED25519 SHA256:contohsidikjari
+Nov 30 17:45:43 web01 sshd[4943]: pam_unix(sshd:session): session opened for user dewi(uid=1001)
+Nov 30 18:17:00 web01 CRON[6820]: pam_unix(cron:session): session opened for user root
+Nov 30 20:17:00 web01 CRON[14020]: pam_unix(cron:session): session opened for user root
+Nov 30 22:17:00 web01 CRON[21220]: pam_unix(cron:session): session opened for user root
+Dec  1 00:17:00 web01 CRON[2020]: pam_unix(cron:session): session opened for user root
+Dec  1 02:17:00 web01 CRON[9220]: pam_unix(cron:session): session opened for user root
+Dec  1 04:17:00 web01 CRON[16420]: pam_unix(cron:session): session opened for user root
+Dec  1 06:17:00 web01 CRON[23620]: pam_unix(cron:session): session opened for user root
+Dec  1 08:00:37 web01 sudo[29837]: budi : TTY=pts/0 ; USER=root ; COMMAND=/usr/bin/apt update
+Dec  1 08:03:32 web01 sshd[30012]: Accepted password for dewi from 192.0.2.58 port 48630 ssh2
+Dec  1 08:03:33 web01 sshd[30013]: pam_unix(sshd:session): session opened for user dewi(uid=1001)
+Dec  1 08:12:32 web01 sshd[30552]: Accepted publickey for andi from 192.0.2.47 port 43753 ssh2: ED25519 SHA256:contohsidikjari
+Dec  1 08:12:33 web01 sshd[30553]: pam_unix(sshd:session): session opened for user andi(uid=1001)
+Dec  1 08:17:00 web01 CRON[30820]: pam_unix(cron:session): session opened for user root
+Dec  1 09:01:05 web01 sshd[3465]: Accepted publickey for budi from 192.0.2.21 port 47505 ssh2: ED25519 SHA256:contohsidikjari
+Dec  1 09:01:06 web01 sshd[3466]: pam_unix(sshd:session): session opened for user budi(uid=1001)
+Dec  1 10:01:50 web01 sshd[7110]: Accepted publickey for dewi from 192.0.2.58 port 49617 ssh2: ED25519 SHA256:contohsidikjari
+Dec  1 10:01:51 web01 sshd[7111]: pam_unix(sshd:session): session opened for user dewi(uid=1001)
+Dec  1 10:17:00 web01 CRON[8020]: pam_unix(cron:session): session opened for user root
+Dec  1 10:36:03 web01 sshd[9163]: Failed password for sari from 192.0.2.34 port 48679 ssh2
+Dec  1 10:36:09 web01 sshd[9169]: Failed password for sari from 192.0.2.34 port 48679 ssh2
+Dec  1 10:36:23 web01 sshd[9183]: Accepted publickey for sari from 192.0.2.34 port 48679 ssh2: ED25519 SHA256:contohsidikjari
+Dec  1 10:36:24 web01 sshd[9184]: pam_unix(sshd:session): session opened for user sari(uid=1001)
+Dec  1 10:54:44 web01 sshd[10284]: Accepted publickey for andi from 192.0.2.47 port 53833 ssh2: ED25519 SHA256:contohsidikjari
+Dec  1 10:54:45 web01 sshd[10285]: pam_unix(sshd:session): session opened for user andi(uid=1001)
+Dec  1 10:56:27 web01 sudo[10387]: budi : TTY=pts/0 ; USER=root ; COMMAND=/usr/bin/apt update
+Dec  1 11:52:14 web01 sshd[13734]: Accepted publickey for sari from 192.0.2.34 port 56358 ssh2: ED25519 SHA256:contohsidikjari
+Dec  1 11:52:15 web01 sshd[13735]: pam_unix(sshd:session): session opened for user sari(uid=1001)
+Dec  1 12:17:00 web01 CRON[15220]: pam_unix(cron:session): session opened for user root
+Dec  1 12:52:26 web01 sshd[17346]: Accepted publickey for sari from 192.0.2.34 port 42168 ssh2: ED25519 SHA256:contohsidikjari
+Dec  1 12:52:27 web01 sshd[17347]: pam_unix(sshd:session): session opened for user sari(uid=1001)
+Dec  1 12:54:51 web01 sshd[17491]: Accepted publickey for budi from 192.0.2.21 port 58250 ssh2: ED25519 SHA256:contohsidikjari
+Dec  1 12:54:52 web01 sshd[17492]: pam_unix(sshd:session): session opened for user budi(uid=1001)
+Dec  1 13:54:03 web01 sudo[21043]: budi : TTY=pts/0 ; USER=root ; COMMAND=/usr/bin/apt update
+Dec  1 14:17:00 web01 CRON[22420]: pam_unix(cron:session): session opened for user root
+Dec  1 14:56:49 web01 sshd[24809]: Accepted publickey for andi from 192.0.2.47 port 59526 ssh2: ED25519 SHA256:contohsidikjari
+Dec  1 14:56:50 web01 sshd[24810]: pam_unix(sshd:session): session opened for user andi(uid=1001)
+Dec  1 15:16:15 web01 sshd[25975]: Accepted password for sari from 192.0.2.34 port 51861 ssh2
+Dec  1 15:16:16 web01 sshd[25976]: pam_unix(sshd:session): session opened for user sari(uid=1001)
+Dec  1 16:17:00 web01 CRON[29620]: pam_unix(cron:session): session opened for user root
+Dec  1 16:53:41 web01 sudo[1821]: budi : TTY=pts/0 ; USER=root ; COMMAND=/usr/bin/apt update
+Dec  1 17:14:30 web01 sshd[3070]: Accepted publickey for dewi from 192.0.2.58 port 59954 ssh2: ED25519 SHA256:contohsidikjari
+Dec  1 17:14:31 web01 sshd[3071]: Accepted publickey for dewi from 192.0.2.58 port 43486 ssh2: ED25519 SHA256:contohsidikjari
+Dec  1 17:14:31 web01 sshd[3071]: pam_unix(sshd:session): session opened for user dewi(uid=1001)
+Dec  1 17:14:32 web01 sshd[3072]: pam_unix(sshd:session): session opened for user dewi(uid=1001)
+Dec  1 17:16:32 web01 sshd[3192]: Failed password for sari from 192.0.2.34 port 56171 ssh2
+Dec  1 17:16:52 web01 sshd[3212]: Accepted password for sari from 192.0.2.34 port 56171 ssh2
+Dec  1 17:16:53 web01 sshd[3213]: pam_unix(sshd:session): session opened for user sari(uid=1001)
+   baris rusak akibat rotasi log
+Dec  1 17:39:17 web01 sudo[4557]: budi : TTY=pts/0 ; USER=root ; COMMAND=/usr/bin/apt update
+Dec  1 17:43:25 web01 sshd[4805]: Accepted publickey for budi from 192.0.2.21 port 48021 ssh2: ED25519 SHA256:contohsidikjari
+Dec  1 17:43:26 web01 sshd[4806]: pam_unix(sshd:session): session opened for user budi(uid=1001)
+Dec  1 17:49:08 web01 sudo[5148]: budi : TTY=pts/0 ; USER=root ; COMMAND=/usr/bin/apt update
+Dec  1 18:17:00 web01 CRON[6820]: pam_unix(cron:session): session opened for user root
+Dec  1 20:17:00 web01 CRON[14020]: pam_unix(cron:session): session opened for user root
+Dec  1 22:17:00 web01 CRON[21220]: pam_unix(cron:session): session opened for user root
+Dec  2 00:17:00 web01 CRON[2020]: pam_unix(cron:session): session opened for user root
+Dec  2 02:17:00 web01 CRON[9220]: pam_unix(cron:session): session opened for user root
+Dec  2 04:17:00 web01 CRON[16420]: pam_unix(cron:session): session opened for user root
+Dec  2 06:17:00 web01 CRON[23620]: pam_unix(cron:session): session opened for user root
+Dec  2 08:17:00 web01 CRON[30820]: pam_unix(cron:session): session opened for user root
+Dec  2 09:04:18 web01 sshd[3658]: Failed password for dewi from 192.0.2.58 port 47501 ssh2
+Dec  2 09:04:38 web01 sshd[3678]: Accepted publickey for dewi from 192.0.2.58 port 47501 ssh2: ED25519 SHA256:contohsidikjari
+Dec  2 09:04:39 web01 sshd[3679]: pam_unix(sshd:session): session opened for user dewi(uid=1001)
+Dec  2 09:17:23 web01 sudo[4443]: budi : TTY=pts/0 ; USER=root ; COMMAND=/usr/bin/apt update
+Dec  2 10:02:11 web01 sshd[7131]: Accepted publickey for budi from 192.0.2.21 port 51894 ssh2: ED25519 SHA256:contohsidikjari
+Dec  2 10:02:12 web01 sshd[7132]: pam_unix(sshd:session): session opened for user budi(uid=1001)
+Dec  2 10:12:10 web01 sshd[7730]: Accepted publickey for andi from 192.0.2.47 port 48123 ssh2: ED25519 SHA256:contohsidikjari
+Dec  2 10:12:11 web01 sshd[7731]: pam_unix(sshd:session): session opened for user andi(uid=1001)
+Dec  2 10:17:00 web01 CRON[8020]: pam_unix(cron:session): session opened for user root
+Dec  2 10:20:14 web01 sshd[8214]: Accepted password for sari from 192.0.2.34 port 55574 ssh2
+Dec  2 10:20:15 web01 sshd[8215]: pam_unix(sshd:session): session opened for user sari(uid=1001)
+Dec  2 11:05:08 web01 sshd[10908]: Invalid user admin from 198.51.100.77 port 45000
+Dec  2 11:05:09 web01 sshd[10909]: Failed password for invalid user admin from 198.51.100.77 port 45000 ssh2
+Dec  2 11:05:16 web01 sshd[10916]: Invalid user root from 198.51.100.77 port 45001
+Dec  2 11:05:17 web01 sshd[10917]: Failed password for invalid user root from 198.51.100.77 port 45001 ssh2
+Dec  2 11:05:26 web01 sshd[10926]: Invalid user test from 198.51.100.77 port 45002
+Dec  2 11:05:27 web01 sshd[10927]: Failed password for invalid user test from 198.51.100.77 port 45002 ssh2
+Dec  2 11:05:33 web01 sshd[10933]: Invalid user oracle from 198.51.100.77 port 45003
+Dec  2 11:05:34 web01 sshd[10934]: Failed password for invalid user oracle from 198.51.100.77 port 45003 ssh2
+Dec  2 11:05:41 web01 sshd[10941]: Invalid user postgres from 198.51.100.77 port 45004
+Dec  2 11:05:42 web01 sshd[10942]: Failed password for invalid user postgres from 198.51.100.77 port 45004 ssh2
+Dec  2 11:05:48 web01 sshd[10948]: Invalid user ubuntu from 198.51.100.77 port 45005
+Dec  2 11:05:49 web01 sshd[10949]: Failed password for invalid user ubuntu from 198.51.100.77 port 45005 ssh2
+Dec  2 11:05:56 web01 sshd[10956]: Invalid user git from 198.51.100.77 port 45006
+Dec  2 11:05:57 web01 sshd[10957]: Failed password for invalid user git from 198.51.100.77 port 45006 ssh2
+Dec  2 11:06:06 web01 sshd[10966]: Invalid user ftp from 198.51.100.77 port 45007
+Dec  2 11:06:07 web01 sshd[10967]: Failed password for invalid user ftp from 198.51.100.77 port 45007 ssh2
+Dec  2 11:06:15 web01 sshd[10975]: Invalid user www from 198.51.100.77 port 45008
+Dec  2 11:06:16 web01 sshd[10976]: Failed password for invalid user www from 198.51.100.77 port 45008 ssh2
+Dec  2 11:06:23 web01 sshd[10983]: Invalid user deploy from 198.51.100.77 port 45009
+Dec  2 11:06:24 web01 sshd[10984]: Failed password for invalid user deploy from 198.51.100.77 port 45009 ssh2
+Dec  2 11:06:29 web01 sshd[10989]: Invalid user jenkins from 198.51.100.77 port 45010
+Dec  2 11:06:30 web01 sshd[10990]: Failed password for invalid user jenkins from 198.51.100.77 port 45010 ssh2
+Dec  2 11:06:35 web01 sshd[10995]: Invalid user hadoop from 198.51.100.77 port 45011
+Dec  2 11:06:36 web01 sshd[10996]: Failed password for invalid user hadoop from 198.51.100.77 port 45011 ssh2
+Dec  2 11:06:44 web01 sshd[11004]: Invalid user mysql from 198.51.100.77 port 45012
+Dec  2 11:06:45 web01 sshd[11005]: Failed password for invalid user mysql from 198.51.100.77 port 45012 ssh2
+Dec  2 11:06:52 web01 sshd[11012]: Invalid user tomcat from 198.51.100.77 port 45013
+Dec  2 11:06:53 web01 sshd[11013]: Failed password for invalid user tomcat from 198.51.100.77 port 45013 ssh2
+Dec  2 11:06:58 web01 sshd[11018]: Invalid user nagios from 198.51.100.77 port 45014
+Dec  2 11:06:59 web01 sshd[11019]: Failed password for invalid user nagios from 198.51.100.77 port 45014 ssh2
+Dec  2 11:07:04 web01 sshd[11024]: Invalid user backup from 198.51.100.77 port 45015
+Dec  2 11:07:05 web01 sshd[11025]: Failed password for invalid user backup from 198.51.100.77 port 45015 ssh2
+Dec  2 11:07:12 web01 sshd[11032]: Invalid user support from 198.51.100.77 port 45016
+Dec  2 11:07:13 web01 sshd[11033]: Failed password for invalid user support from 198.51.100.77 port 45016 ssh2
+Dec  2 11:07:19 web01 sshd[11039]: Invalid user user from 198.51.100.77 port 45017
+Dec  2 11:07:20 web01 sshd[11040]: Failed password for invalid user user from 198.51.100.77 port 45017 ssh2
+Dec  2 11:07:27 web01 sshd[11047]: Invalid user guest from 198.51.100.77 port 45018
+Dec  2 11:07:28 web01 sshd[11048]: Failed password for invalid user guest from 198.51.100.77 port 45018 ssh2
+Dec  2 11:07:34 web01 sshd[11054]: Invalid user info from 198.51.100.77 port 45019
+Dec  2 11:07:35 web01 sshd[11055]: Failed password for invalid user info from 198.51.100.77 port 45019 ssh2
+Dec  2 11:07:43 web01 sshd[11063]: Invalid user pi from 198.51.100.77 port 45020
+Dec  2 11:07:44 web01 sshd[11064]: Failed password for invalid user pi from 198.51.100.77 port 45020 ssh2
+Dec  2 11:07:53 web01 sshd[11073]: Invalid user ansible from 198.51.100.77 port 45021
+Dec  2 11:07:54 web01 sshd[11074]: Failed password for invalid user ansible from 198.51.100.77 port 45021 ssh2
+Dec  2 11:08:02 web01 sshd[11082]: Invalid user vagrant from 198.51.100.77 port 45022
+Dec  2 11:08:03 web01 sshd[11083]: Failed password for invalid user vagrant from 198.51.100.77 port 45022 ssh2
+Dec  2 11:08:12 web01 sshd[11092]: Invalid user redis from 198.51.100.77 port 45023
+Dec  2 11:08:13 web01 sshd[11093]: Failed password for invalid user redis from 198.51.100.77 port 45023 ssh2
+Dec  2 11:54:00 web01 sudo[13840]: budi : TTY=pts/0 ; USER=root ; COMMAND=/usr/bin/apt update
+Dec  2 12:11:20 web01 sshd[14880]: Accepted password for dewi from 192.0.2.58 port 59282 ssh2
+Dec  2 12:11:21 web01 sshd[14881]: pam_unix(sshd:session): session opened for user dewi(uid=1001)
+Dec  2 12:17:00 web01 CRON[15220]: pam_unix(cron:session): session opened for user root
+Dec  2 12:19:57 web01 sudo[15397]: budi : TTY=pts/0 ; USER=root ; COMMAND=/usr/bin/apt update
+Dec  2 12:21:32 web01 sshd[15492]: Accepted password for budi from 192.0.2.21 port 41898 ssh2
+Dec  2 12:21:33 web01 sshd[15493]: pam_unix(sshd:session): session opened for user budi(uid=1001)
+Dec  2 13:04:10 web01 sudo[18050]: budi : TTY=pts/0 ; USER=root ; COMMAND=/usr/bin/apt update
+Dec  2 14:17:00 web01 CRON[22420]: pam_unix(cron:session): session opened for user root
+Dec  2 14:47:52 web01 sshd[24272]: Accepted publickey for andi from 192.0.2.47 port 54355 ssh2: ED25519 SHA256:contohsidikjari
+Dec  2 14:47:53 web01 sshd[24273]: pam_unix(sshd:session): session opened for user andi(uid=1001)
+Dec  2 16:17:00 web01 CRON[29620]: pam_unix(cron:session): session opened for user root
+Dec  2 16:50:12 web01 sudo[1612]: budi : TTY=pts/0 ; USER=root ; COMMAND=/usr/bin/apt update
+Dec  2 16:50:49 web01 sshd[1649]: Accepted password for sari from 192.0.2.34 port 42267 ssh2
+Dec  2 16:50:50 web01 sshd[1650]: pam_unix(sshd:session): session opened for user sari(uid=1001)
+Dec  2 17:21:35 web01 sudo[3495]: budi : TTY=pts/0 ; USER=root ; COMMAND=/usr/bin/apt update
+Dec  2 17:36:21 web01 sshd[4381]: Accepted password for andi from 192.0.2.47 port 59876 ssh2
+Dec  2 17:36:22 web01 sshd[4382]: pam_unix(sshd:session): session opened for user andi(uid=1001)
+Dec  2 17:49:03 web01 sshd[5143]: Accepted publickey for andi from 192.0.2.47 port 46591 ssh2: ED25519 SHA256:contohsidikjari
+-- MARK --
+Dec  2 17:49:04 web01 sshd[5144]: pam_unix(sshd:session): session opened for user andi(uid=1001)
+Dec  2 18:17:00 web01 CRON[6820]: pam_unix(cron:session): session opened for user root
+Dec  2 20:17:00 web01 CRON[14020]: pam_unix(cron:session): session opened for user root
+Dec  2 22:17:00 web01 CRON[21220]: pam_unix(cron:session): session opened for user root
+Dec  3 00:17:00 web01 CRON[2020]: pam_unix(cron:session): session opened for user root
+Dec  3 02:17:00 web01 CRON[9220]: pam_unix(cron:session): session opened for user root
+Dec  3 04:17:00 web01 CRON[16420]: pam_unix(cron:session): session opened for user root
+Dec  3 06:17:00 web01 CRON[23620]: pam_unix(cron:session): session opened for user root
+Dec  3 08:17:00 web01 CRON[30820]: pam_unix(cron:session): session opened for user root
+Dec  3 08:55:15 web01 sshd[3115]: Accepted password for andi from 192.0.2.47 port 57713 ssh2
+Dec  3 08:55:16 web01 sshd[3116]: pam_unix(sshd:session): session opened for user andi(uid=1001)
+Dec  3 09:06:12 web01 sshd[3772]: Accepted password for sari from 192.0.2.34 port 53193 ssh2
+Dec  3 09:06:13 web01 sshd[3773]: pam_unix(sshd:session): session opened for user sari(uid=1001)
+Dec  3 09:22:20 web01 sshd[4740]: Accepted password for andi from 192.0.2.47 port 54520 ssh2
+Dec  3 09:22:21 web01 sshd[4741]: pam_unix(sshd:session): session opened for user andi(uid=1001)
+Dec  3 10:17:00 web01 CRON[8020]: pam_unix(cron:session): session opened for user root
+Dec  3 10:49:04 web01 sudo[9944]: budi : TTY=pts/0 ; USER=root ; COMMAND=/usr/bin/apt update
+Dec  3 11:01:39 web01 sshd[10699]: Accepted password for dewi from 192.0.2.58 port 53317 ssh2
+Dec  3 11:01:40 web01 sshd[10700]: pam_unix(sshd:session): session opened for user dewi(uid=1001)
+Dec  3 11:27:25 web01 sudo[12245]: budi : TTY=pts/0 ; USER=root ; COMMAND=/usr/bin/apt update
+Dec  3 11:27:58 web01 sshd[12278]: Failed password for budi from 192.0.2.21 port 43090 ssh2
+Dec  3 11:28:04 web01 sshd[12284]: Failed password for budi from 192.0.2.21 port 43090 ssh2
+Dec  3 11:28:18 web01 sshd[12298]: Accepted publickey for budi from 192.0.2.21 port 43090 ssh2: ED25519 SHA256:contohsidikjari
+Dec  3 11:28:19 web01 sshd[12299]: pam_unix(sshd:session): session opened for user budi(uid=1001)
+Dec  3 12:17:00 web01 CRON[15220]: pam_unix(cron:session): session opened for user root
+Dec  3 12:31:35 web01 sshd[16095]: Accepted publickey for sari from 192.0.2.34 port 46278 ssh2: ED25519 SHA256:contohsidikjari
+Dec  3 12:31:36 web01 sshd[16096]: pam_unix(sshd:session): session opened for user sari(uid=1001)
+Dec  3 13:11:34 web01 sudo[18494]: budi : TTY=pts/0 ; USER=root ; COMMAND=/usr/bin/apt update
+Dec  3 13:24:05 web01 sudo[19245]: budi : TTY=pts/0 ; USER=root ; COMMAND=/usr/bin/apt update
+Dec  3 14:17:00 web01 CRON[22420]: pam_unix(cron:session): session opened for user root
+Dec  3 15:06:26 web01 sshd[25386]: Accepted publickey for dewi from 192.0.2.58 port 48690 ssh2: ED25519 SHA256:contohsidikjari
+Dec  3 15:06:27 web01 sshd[25387]: pam_unix(sshd:session): session opened for user dewi(uid=1001)
+Dec  3 15:18:02 web01 sshd[26082]: Accepted password for dewi from 192.0.2.58 port 41921 ssh2
+Dec  3 15:18:03 web01 sshd[26083]: pam_unix(sshd:session): session opened for user dewi(uid=1001)
+Dec  3 15:40:48 web01 sshd[27448]: Accepted password for andi from 192.0.2.47 port 46012 ssh2
+Dec  3 15:40:49 web01 sshd[27449]: pam_unix(sshd:session): session opened for user andi(uid=1001)
+Dec  3 15:42:02 web01 sudo[27522]: budi : TTY=pts/0 ; USER=root ; COMMAND=/usr/bin/apt update
+Dec  3 15:42:39 web01 sshd[27559]: Accepted password for budi from 192.0.2.21 port 53470 ssh2
+Dec  3 15:42:40 web01 sshd[27560]: pam_unix(sshd:session): session opened for user budi(uid=1001)
+Dec  3 16:17:00 web01 CRON[29620]: pam_unix(cron:session): session opened for user root
+Dec  3 16:36:16 web01 sshd[30776]: Accepted publickey for budi from 192.0.2.21 port 47962 ssh2: ED25519 SHA256:contohsidikjari
+Dec  3 16:36:17 web01 sshd[30777]: pam_unix(sshd:session): session opened for user budi(uid=1001)
+Dec  3 16:51:34 web01 sudo[1694]: budi : TTY=pts/0 ; USER=root ; COMMAND=/usr/bin/apt update
+Dec  3 18:17:00 web01 CRON[6820]: pam_unix(cron:session): session opened for user root
+Dec  3 20:17:00 web01 CRON[14020]: pam_unix(cron:session): session opened for user root
+Dec  3 22:17:00 web01 CRON[21220]: pam_unix(cron:session): session opened for user root
+Dec  4 00:17:00 web01 CRON[2020]: pam_unix(cron:session): session opened for user root
+Dec  4 02:17:00 web01 CRON[9220]: pam_unix(cron:session): session opened for user root
+Dec  4 04:17:00 web01 CRON[16420]: pam_unix(cron:session): session opened for user root
+Dec  4 06:17:00 web01 CRON[23620]: pam_unix(cron:session): session opened for user root
+Dec  4 08:10:10 web01 sshd[30410]: Accepted password for andi from 192.0.2.47 port 55017 ssh2
+Dec  4 08:10:11 web01 sshd[30411]: pam_unix(sshd:session): session opened for user andi(uid=1001)
+Dec  4 08:17:00 web01 CRON[30820]: pam_unix(cron:session): session opened for user root
+Dec  4 09:02:07 web01 sshd[3527]: Failed password for budi from 192.0.2.21 port 56640 ssh2
+Dec  4 09:02:27 web01 sshd[3547]: Accepted password for budi from 192.0.2.21 port 56640 ssh2
+Dec  4 09:02:28 web01 sshd[3548]: pam_unix(sshd:session): session opened for user budi(uid=1001)
+Dec  4 09:03:52 web01 sshd[3632]: Accepted password for budi from 192.0.2.21 port 58978 ssh2
+Dec  4 09:03:53 web01 sshd[3633]: pam_unix(sshd:session): session opened for user budi(uid=1001)
+Dec  4 09:20:01 web01 sshd[4601]: Accepted publickey for andi from 192.0.2.47 port 57617 ssh2: ED25519 SHA256:contohsidikjari
+Dec  4 09:20:02 web01 sshd[4602]: pam_unix(sshd:session): session opened for user andi(uid=1001)
+Dec  4 09:29:32 web01 sshd[5172]: Accepted publickey for sari from 192.0.2.34 port 53737 ssh2: ED25519 SHA256:contohsidikjari
+Dec  4 09:29:33 web01 sshd[5173]: pam_unix(sshd:session): session opened for user sari(uid=1001)
+Dec  4 09:53:08 web01 sudo[6588]: budi : TTY=pts/0 ; USER=root ; COMMAND=/usr/bin/apt update
+Dec  4 09:56:54 web01 sudo[6814]: budi : TTY=pts/0 ; USER=root ; COMMAND=/usr/bin/apt update
+Dec  4 10:06:04 web01 sudo[7364]: budi : TTY=pts/0 ; USER=root ; COMMAND=/usr/bin/apt update
+Dec  4 10:17:00 web01 CRON[8020]: pam_unix(cron:session): session opened for user root
+Dec  4 10:22:57 web01 sshd[8377]: Accepted password for andi from 192.0.2.47 port 49830 ssh2
+Dec  4 10:22:58 web01 sshd[8378]: pam_unix(sshd:session): session opened for user andi(uid=1001)
+Dec  4 10:26:40 web01 sudo[8600]: budi : TTY=pts/0 ; USER=root ; COMMAND=/usr/bin/apt update
+Dec  4 10:49:47 web01 sudo[9987]: budi : TTY=pts/0 ; USER=root ; COMMAND=/usr/bin/apt update
+Dec  4 11:43:06 web01 sshd[13186]: Accepted publickey for andi from 192.0.2.47 port 50295 ssh2: ED25519 SHA256:contohsidikjari
+Dec  4 11:43:07 web01 sshd[13187]: pam_unix(sshd:session): session opened for user andi(uid=1001)
+Dec  4 12:16:54 web01 sshd[15214]: Failed password for sari from 192.0.2.34 port 53230 ssh2
+Dec  4 12:17:00 web01 CRON[15220]: pam_unix(cron:session): session opened for user root
+Dec  4 12:17:14 web01 sshd[15234]: Accepted password for sari from 192.0.2.34 port 53230 ssh2
+Dec  4 12:17:15 web01 sshd[15235]: pam_unix(sshd:session): session opened for user sari(uid=1001)
+Dec  4 12:48:52 web01 sudo[17132]: budi : TTY=pts/0 ; USER=root ; COMMAND=/usr/bin/apt update
+Dec  4 13:11:16 web01 sshd[18476]: Accepted publickey for dewi from 192.0.2.58 port 45169 ssh2: ED25519 SHA256:contohsidikjari
+Dec  4 13:11:17 web01 sshd[18477]: pam_unix(sshd:session): session opened for user dewi(uid=1001)
+Dec  4 13:42:32 web01 sshd[20352]: Failed password for budi from 192.0.2.21 port 41873 ssh2
+Dec  4 13:42:38 web01 sshd[20358]: Failed password for budi from 192.0.2.21 port 41873 ssh2
+Dec  4 13:42:52 web01 sshd[20372]: Accepted password for budi from 192.0.2.21 port 41873 ssh2
+Dec  4 13:42:53 web01 sshd[20373]: pam_unix(sshd:session): session opened for user budi(uid=1001)
+Dec  4 14:17:00 web01 CRON[22420]: pam_unix(cron:session): session opened for user root
+Dec  4 14:21:12 web01 sshd[22672]: Accepted publickey for dewi from 192.0.2.58 port 42254 ssh2: ED25519 SHA256:contohsidikjari
+Dec  4 14:21:13 web01 sshd[22673]: pam_unix(sshd:session): session opened for user dewi(uid=1001)
+Dec  4 16:17:00 web01 CRON[29620]: pam_unix(cron:session): session opened for user root
+Dec  4 17:37:44 web01 sshd[4464]: Accepted publickey for dewi from 192.0.2.58 port 40256 ssh2: ED25519 SHA256:contohsidikjari
+Dec  4 17:37:45 web01 sshd[4465]: pam_unix(sshd:session): session opened for user dewi(uid=1001)
+Dec  4 18:17:00 web01 CRON[6820]: pam_unix(cron:session): session opened for user root
+Dec  4 20:17:00 web01 CRON[14020]: pam_unix(cron:session): session opened for user root
+Dec  4 22:17:00 web01 CRON[21220]: pam_unix(cron:session): session opened for user root
