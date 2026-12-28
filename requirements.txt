@@ -1,0 +1,2 @@
+# Dipakai Streamlit Community Cloud. Daftar dependensi ada di pyproject.toml.
+-e .[dashboard]
