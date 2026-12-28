@@ -37,4 +37,6 @@ jobs:
           cache: pip
       - run: pip install -e ".[dev]"
       - run: loglens rules validate
-      - run: pytest --cov=loglens --cov-report=term-missing
+      - run: pytest -m "not performance" --cov=loglens --cov-report=term-missing
+      # Benchmark tanpa coverage: instrumentasinya memperlambat beberapa kali lipat.
+      - run: pytest -m performance -s
