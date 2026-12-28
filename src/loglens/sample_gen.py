@@ -1,4 +1,4 @@
-"""Generator log sintetis (PRD bagian 10).
+"""Generator log sintetis.
 
 Semua IP berasal dari rentang dokumentasi (192.0.2.0/24, 198.51.100.0/24,
 203.0.113.0/24) dan semua nama fiktif, sehingga aman dipublikasikan.

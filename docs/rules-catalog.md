@@ -17,7 +17,7 @@ Definisi lengkap, termasuk false positive dan saran respons, ada di folder `rule
 
 ## Catatan pemetaan
 
-Pemetaan mengikuti PRD. Dua di antaranya bisa diperdebatkan dan layak ditinjau:
+Dua pemetaan di bawah bisa diperdebatkan dan layak ditinjau:
 
 - **LL-004 (T1087, Account Discovery).** Teknik ini umumnya menggambarkan enumerasi akun setelah penyerang berada di sistem. Menebak username SSH dari luar lebih dekat ke T1589 (Gather Victim Identity Information) atau bagian dari T1110.
 - **LL-010 (T1068, Exploitation for Privilege Escalation).** Event 4672 hanya menunjukkan logon dengan hak istimewa, bukan eksploitasi. T1078 (Valid Accounts) atau T1098 (Account Manipulation) bisa lebih tepat.

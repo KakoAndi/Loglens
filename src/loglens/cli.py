@@ -1,4 +1,4 @@
-"""Antarmuka command-line (PRD bagian 6.6).
+"""Antarmuka command-line.
 
 Exit code: 0 = selesai, 1 = ada temuan >= --fail-on, 2 = salah pakai/konfigurasi.
 """

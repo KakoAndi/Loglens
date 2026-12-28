@@ -1,4 +1,4 @@
-"""Ringkasan untuk terminal (PRD Lampiran A)."""
+"""Ringkasan untuk terminal."""
 
 from __future__ import annotations
 

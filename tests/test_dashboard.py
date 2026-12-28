@@ -63,7 +63,7 @@ def test_every_page_renders(scenario):
 
 @pytest.mark.parametrize("scenario", ["compromise", "windows-attack"])
 def test_dashboard_matches_cli(scenario, tmp_path):
-    """Metrik PRD: temuan dashboard 100% sama dengan CLI pada dataset yang sama."""
+    """Temuan dashboard 100% sama dengan CLI pada dataset yang sama."""
     paths = write_sample(scenario, tmp_path)
     out = tmp_path / "out"
     args = ["analyze", *map(str, paths), "--year", "2026", "--out", str(out), "--format", "json"]

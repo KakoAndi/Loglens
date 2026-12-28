@@ -1,33 +1,63 @@
-# loglens
+# LogLens
 
-Log analyzer defensif untuk mendeteksi brute force dan anomali dari **SSH auth.log**, **access log Nginx/Apache**, dan **Windows Security Event Log**. Setiap temuan disertai severity, bukti baris log, pemetaan MITRE ATT&CK, kemungkinan false positive, dan saran tindak lanjut. Tersedia sebagai CLI dan dashboard web lokal.
+**Log analyzer defensif untuk mendeteksi brute force dan anomali** dari SSH `auth.log`, access log Nginx/Apache, dan Windows Security Event Log. Tersedia sebagai CLI dan dashboard web lokal.
 
-![Demo dashboard loglens](docs/images/demo.gif)
+[![CI](https://github.com/KakoAndi/Loglens/actions/workflows/ci.yml/badge.svg)](https://github.com/KakoAndi/Loglens/actions/workflows/ci.yml)
+[![CodeQL](https://github.com/KakoAndi/Loglens/actions/workflows/codeql.yml/badge.svg)](https://github.com/KakoAndi/Loglens/actions/workflows/codeql.yml)
+![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue)
+[![Lisensi MIT](https://img.shields.io/badge/lisensi-MIT-green)](LICENSE)
+
+![Demo dashboard LogLens](docs/images/demo.gif)
+
+## Apa yang dikerjakan
+
+Log server berisi ribuan baris, sehingga tebak password atau pemindaian mudah terlewat bila dibaca manual. LogLens membaca file log tersebut dan merangkumnya menjadi daftar temuan berprioritas. Setiap temuan disertai:
+
+- tingkat keparahan (*critical*, *high*, *medium*, *low*)
+- bukti berupa nomor dan isi baris log
+- pemetaan ke teknik [MITRE ATT&CK](https://attack.mitre.org/)
+- kemungkinan *false positive* dan saran tindak lanjut
 
 ## Fitur
 
-- 10 aturan deteksi bawaan (LL-001 s.d. LL-010) dalam YAML, bisa diubah dan ditambah tanpa menyentuh kode
+- 10 aturan deteksi bawaan dalam YAML, bisa diubah dan ditambah tanpa menyentuh kode
 - Deteksi otomatis tipe log, mendukung file `.gz` dan banyak file sekaligus
+- Dashboard Streamlit: Overview, Temuan, Investigasi, Timeline, Ekspor
 - Laporan Markdown, JSON, HTML mandiri (bisa dibuka tanpa internet), CSV, dan grafik PNG
 - Allowlist IP (termasuk CIDR) dan akun
-- Dashboard: Overview, Temuan, Investigasi, Timeline, Ekspor
 - Generator log sintetis untuk demo dan pengujian
 
-## Instalasi
+## Mulai cepat
 
-Butuh **Python 3.11 atau lebih baru**. Proyek ini belum dipublikasikan ke PyPI, jadi instal dari folder proyek.
+Butuh **Git** dan **Python 3.11 atau lebih baru**. LogLens belum dipublikasikan ke PyPI, jadi pasang dari hasil clone.
 
 ```bash
-cd loglens
+git clone https://github.com/KakoAndi/Loglens.git
+cd Loglens
 python -m venv .venv
-source .venv/bin/activate          # Linux / macOS
-# .venv\Scripts\Activate.ps1       # Windows PowerShell
-
-pip install ".[dashboard]"         # CLI + dashboard
-# pip install .                    # CLI saja
 ```
 
-## Mulai cepat
+**Windows (PowerShell):**
+
+```powershell
+.\.venv\Scripts\Activate.ps1
+pip install ".[dashboard]"
+loglens dashboard
+```
+
+**Linux / macOS:**
+
+```bash
+source .venv/bin/activate
+pip install ".[dashboard]"
+loglens dashboard
+```
+
+Dashboard terbuka di http://127.0.0.1:8501. Klik **Pakai dataset contoh** di sidebar untuk mencobanya tanpa file sendiri.
+
+> Bila PowerShell menolak menjalankan `Activate.ps1`, lewati baris itu dan panggil langsung `.\.venv\Scripts\python -m pip install ".[dashboard]"` lalu `.\.venv\Scripts\loglens dashboard`.
+
+### Lewat terminal
 
 Folder `data/sample/` sudah berisi log sintetis.
 
@@ -47,17 +77,26 @@ TEMUAN: 3  (Critical: 1, High: 1, Low: 1)
   MITRE   : T1110, T1078
 ```
 
-Contoh laporan lengkap ada di [docs/sample-report/](docs/sample-report/report.md) ([Markdown](docs/sample-report/report.md), [JSON](docs/sample-report/report.json), HTML mandiri: `docs/sample-report/report.html`).
+Contoh laporan lengkap: [Markdown](docs/sample-report/report.md) · [JSON](docs/sample-report/report.json) · HTML mandiri di `docs/sample-report/report.html` (unduh lalu buka di browser).
 
-Lalu buka `reports/report.html`, atau jalankan dashboard:
+> **Kenapa `--year`?** Format syslog klasik (`Dec  3 02:14:08`) tidak menyimpan tahun. Tanpa `--year`, LogLens menebaknya dan mencatat tebakan itu di laporan.
 
-```bash
-loglens dashboard                  # http://127.0.0.1:8501
-```
+## Aturan deteksi
 
-Klik **Pakai dataset contoh** di sidebar untuk mencoba tanpa file sendiri.
+| ID | Nama | Severity | Pemicu default | MITRE ATT&CK |
+|---|---|---|---|---|
+| LL-001 | SSH Brute Force | high | 5 login gagal / 2 menit per IP | T1110.001 |
+| LL-002 | Login Berhasil Setelah Brute Force | critical | 5 gagal lalu sukses / 10 menit per IP | T1110, T1078 |
+| LL-003 | Password Spraying | high | 10 username berbeda / 5 menit per IP | T1110.003 |
+| LL-004 | Enumerasi User | medium | 5 invalid user / 5 menit per IP | T1087 |
+| LL-005 | Login di Luar Jam Kerja | low | di luar 07:00-19:00, Senin-Jumat | T1078 |
+| LL-006 | Windows Brute Force | high | 5 Event 4625 / 2 menit per IP atau akun | T1110 |
+| LL-007 | Logon Remote Tidak Biasa | medium | 4624 LogonType 10 dari IP baru | T1021.001 |
+| LL-008 | Pemindaian Web | medium | 30 respons 403/404 / 1 menit per IP | T1595 |
+| LL-009 | Probing Path Sensitif | medium | `/.env`, `/.git`, `/wp-login.php`, dll. | T1190 |
+| LL-010 | Penggunaan Privilege Tinggi Mendadak | medium | 4672 untuk akun yang sebelumnya tidak pernah | T1068 |
 
-> **Kenapa `--year`?** Format syslog klasik (`Dec  3 02:14:08`) tidak menyimpan tahun. Tanpa `--year`, loglens menebaknya dan mencatat tebakan itu di laporan.
+Catatan pemetaan ada di [katalog aturan](docs/rules-catalog.md).
 
 ## Perintah
 
@@ -137,7 +176,7 @@ Untuk CSV, angka "Baris dibaca" menghitung record, sedangkan nomor baris pada bu
 
 ## Allowlist
 
-Salin [`allowlist.example.yaml`](allowlist.example.yaml), sesuaikan, lalu:
+Salin [`allowlist.example.yaml`](allowlist.example.yaml) menjadi `allowlist.yaml`, sesuaikan, lalu:
 
 ```bash
 loglens analyze auth.log --allowlist allowlist.yaml
@@ -154,12 +193,38 @@ loglens rules validate --rules aturan-saya
 loglens analyze auth.log --rules aturan-saya
 ```
 
-`--rules` **menggantikan** seluruh aturan bawaan, jadi mulailah dari salinannya. Lihat [panduan menulis aturan](docs/writing-rules.md) dan [katalog aturan](docs/rules-catalog.md).
+`--rules` **menggantikan** seluruh aturan bawaan, jadi mulailah dari salinannya. Lihat [panduan menulis aturan](docs/writing-rules.md).
 
-## Dashboard dan privasi
+## Arsitektur
 
-- Server hanya mendengarkan di `127.0.0.1`. Dashboard **tidak punya login**, jadi jangan diubah ke `0.0.0.0` di jaringan bersama.
-- File yang diunggah diproses di memori dan tidak ditulis ke disk oleh loglens.
+```mermaid
+flowchart LR
+  A[File log] --> B[Reader dan Parser]
+  B --> C[Event seragam]
+  C --> D[Engine aturan]
+  R[Aturan YAML] --> D
+  W[Allowlist] --> D
+  D --> E[Temuan]
+  E --> F[CLI dan laporan]
+  E --> G[Dashboard]
+```
+
+| Folder | Isi |
+|---|---|
+| `src/loglens/parsers/` | Parser SSH, Nginx/Apache, dan Windows |
+| `src/loglens/engine/` | Pemuat dan evaluator aturan |
+| `src/loglens/reporting/` | Semua format laporan |
+| `src/loglens/dashboard/` | Tampilan Streamlit, tanpa logika deteksi |
+| `rules/` | Aturan deteksi bawaan |
+| `data/sample/` | Log sintetis |
+| `tests/` | Pengujian otomatis |
+
+Detail keputusan desain ada di [docs/architecture.md](docs/architecture.md).
+
+## Keamanan dan privasi
+
+- Server dashboard hanya mendengarkan di `127.0.0.1`. Dashboard **tidak punya login**, jadi jangan diubah ke `0.0.0.0` di jaringan bersama.
+- File yang diunggah diproses di memori dan tidak ditulis ke disk oleh LogLens.
 - **Jangan mengunggah log sensitif ke instance yang bisa diakses publik.** Log berisi IP, nama akun, dan struktur sistem Anda. Demo publik hanya boleh memakai data sintetis.
 - Batas unggah 200 MB per file (500 MB setelah dekompresi). Seluruh event disimpan di memori untuk event explorer, jadi untuk file sangat besar gunakan CLI.
 
@@ -173,7 +238,7 @@ Isi log adalah data yang bisa dikendalikan penyerang (username, User-Agent, path
 - LL-010 mengabaikan akun berakhiran `$` (akun komputer), sehingga akun tersembunyi bernama `nama$` luput dari aturan ini.
 - Pesan Windows non-Inggris belum didukung (gunakan skrip PowerShell di atas).
 - Baris di atas 64 KB dipotong.
-- loglens menganalisis file, bukan memantau secara real-time, dan tidak memblokir apa pun. Ini bukan pengganti SIEM.
+- LogLens menganalisis file, bukan memantau secara real-time, dan tidak memblokir apa pun. Ini bukan pengganti SIEM.
 
 ## Penggunaan bertanggung jawab
 
@@ -183,13 +248,13 @@ Gunakan hanya pada log sistem milik Anda sendiri atau yang Anda berwenang periks
 
 ```bash
 pip install -e ".[dev]"
-pytest --cov=loglens               # test + coverage (minimal 80%)
-pytest -m performance -s           # benchmark
+pytest -m "not performance" --cov=loglens   # test + coverage (minimal 80%)
+pytest -m performance -s                    # benchmark, tanpa coverage
 ruff check . && black --check . && mypy
-python -m tests.update_golden      # perbarui golden file setelah perubahan yang disengaja
+python -m tests.update_golden               # perbarui golden file setelah perubahan yang disengaja
 ```
 
-Arsitektur dijelaskan di [docs/architecture.md](docs/architecture.md). Kode dashboard berada di `src/loglens/dashboard/views/` (bukan `pages/`, karena nama itu memicu mode multipage lama Streamlit).
+Kode halaman dashboard berada di `src/loglens/dashboard/views/` (bukan `pages/`, karena nama itu memicu mode multipage lama Streamlit).
 
 ## Lisensi
 

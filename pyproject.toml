@@ -75,7 +75,7 @@ known-first-party = ["loglens", "conftest"]
 extend-immutable-calls = ["typer.Option", "typer.Argument"]
 
 [tool.ruff.lint.per-file-ignores]
-# Nama halaman Streamlit diawali angka (sesuai struktur di PRD).
+# Nama halaman Streamlit diawali angka sesuai urutannya.
 "src/loglens/dashboard/views/*" = ["N999"]
 
 [tool.black]

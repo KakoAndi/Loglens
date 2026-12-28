@@ -60,7 +60,7 @@ class Severity(IntEnum):
 # `slots=True` menghemat memori cukup banyak saat ada ratusan ribu event.
 @dataclass(slots=True)
 class Event:
-    """Satu kejadian yang sudah dinormalisasi (PRD bagian 6.2)."""
+    """Satu kejadian yang sudah dinormalisasi."""
 
     timestamp: datetime  # selalu timezone-aware, dalam UTC
     source_type: SourceType
@@ -75,7 +75,7 @@ class Event:
     http_status: int | None = None
     http_path: str | None = None
     user_agent: str | None = None
-    # Dua field di bawah tidak ada di tabel PRD, tetapi wajib untuk aturan Windows.
+    # Dua field di bawah wajib untuk aturan Windows.
     logon_type: int | None = None
     process_name: str | None = None
 
